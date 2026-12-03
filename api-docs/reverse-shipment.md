@@ -7,7 +7,9 @@ sidebar_position: 6
 Creates and manifests a reverse (return) pickup shipment.
 
 **Method:** `POST`
-**Endpoint:** `/custom/api/v1/reverse-order-orchestration`
+**Endpoint:** `/custom/api/v2/reverse-order-orchestration`
+
+> **Upgrading from v1?** The v2 endpoint accepts the same request fields as v1. The key difference is in how QC reference images and variant QC settings are handled — see [What changed in v2](#what-changed-in-v2) below.
 
 ## Request Fields
 
@@ -74,7 +76,7 @@ Creates and manifests a reverse (return) pickup shipment.
 ## Sample Request
 
 ```bash
-curl --location 'https://shazam.velocity.in/custom/api/v1/reverse-order-orchestration' \
+curl --location 'https://shazam.velocity.in/custom/api/v2/reverse-order-orchestration' \
 --header 'Content-Type: application/json' \
 --header 'Authorization: oEKN6oibwqhFWhSnBDBJUQ' \
 --data-raw '{
@@ -107,16 +109,15 @@ curl --location 'https://shazam.velocity.in/custom/api/v1/reverse-order-orchestr
   "order_items": [
     {
       "name": "shoes",
-      "qc_enable": true,
-      "qc_product_name": "shoes",
       "sku": "WSH234",
       "units": 1,
       "selling_price": 100,
       "discount": 0,
-      "qc_brand": "Levi",
-      "qc_product_image": "https://example.com/image1.jpg",
-      "qc_product_image_2": "https://example.com/image2.jpg",
-      "qc_product_image_3": "https://example.com/image3.jpg"
+      "metadata": {
+        "qc_product_image": "https://example.com/image1.jpg",
+        "qc_product_image_2": "https://example.com/image2.jpg",
+        "qc_product_image_3": "https://example.com/image3.jpg"
+      }
     }
   ],
   "payment_method": "PREPAID",
@@ -167,33 +168,70 @@ curl --location 'https://shazam.velocity.in/custom/api/v1/reverse-order-orchestr
 
 ## QC Shipments (Quality Check)
 
-For manifesting a QC shipment, the following parameters must be passed in `order_items`:
-- `qc_enable`: `true`
-- `qc_product_name`: Product name
-- `qc_product_image`: Primary product image URL (mandatory)
-- `qc_product_image_2`: Second product image URL (optional)
-- `qc_product_image_3`: Third product image URL (optional)
+QC eligibility in v2 is controlled entirely by the **Variant's `qc_enabled` flag**, which you manage via the Variant API. The reverse-order-orchestration call itself never turns QC on or off on the variant.
 
-You can pass up to **3 product images** per item. Only `qc_product_image` is required when QC is enabled; the additional image fields are optional.
+### How to enable QC for a SKU
 
-### QC Item Fields
+1. Use the Variant API to set `qc_enabled: true` on the SKU before creating the return
+2. Configure the QC parameters you want checked (brand name, color, size, etc.) in Velocity Shipping under **Settings → Return Quality Check**
+3. When you call `/api/v2/reverse-order-orchestration`, if the variant has `qc_enabled: true`, QC will be triggered automatically
 
-| Field | Type | Required | Description | Example |
-|-------|------|----------|-------------|---------|
-| qc_enable | boolean | Yes | Enable quality check for this item | true |
-| qc_product_name | string | Yes | Product name for QC | shoes |
-| qc_brand | string | Optional | Brand name | Levi |
-| qc_product_image | string | Yes | Primary product image URL | https://example.com/image1.jpg |
-| qc_product_image_2 | string | Optional | Second product image URL | https://example.com/image2.jpg |
-| qc_product_image_3 | string | Optional | Third product image URL | https://example.com/image3.jpg |
+### Passing per-return QC reference images
+
+Pass reference images inside each item's `metadata` object. These images are attached to the specific return order — they do **not** overwrite the product's global images on the variant.
+
+```json
+"order_items": [
+  {
+    "name": "shoes",
+    "sku": "WSH234",
+    "units": 1,
+    "selling_price": 100,
+    "discount": 0,
+    "metadata": {
+      "qc_product_image": "https://example.com/return-specific-image1.jpg",
+      "qc_product_image_2": "https://example.com/return-specific-image2.jpg",
+      "qc_product_image_3": "https://example.com/return-specific-image3.jpg"
+    }
+  }
+]
+```
+
+If you omit `metadata.qc_product_image`, the carrier will use the product images already stored on the variant as QC reference images.
+
+### QC Item Fields (inside `metadata`)
+
+| Field | Type | Required | Description |
+|-------|------|----------|-------------|
+| qc_product_image | string | Optional | Primary reference image URL for this return |
+| qc_product_image_2 | string | Optional | Second reference image URL |
+| qc_product_image_3 | string | Optional | Third reference image URL |
+
+> You can pass up to 3 reference images. These are specific to this return order and do not affect the product variant's stored images.
 
 ### Prerequisites for QC
 
 1. **Enable Return QC in Velocity Shipping:** Navigate to Settings → Return Quality Check
-2. **Check Courier-level QC Guidelines:** Ensure selected QC parameters comply with courier guidelines
-3. **Enable QC at SKU Level:** For each SKU requiring QC, enable QC and provide required details
+2. **Enable QC at SKU Level:** Use the Variant API to set `qc_enabled: true` for each SKU that requires QC
+3. **Check Courier-level QC Guidelines:** Ensure selected QC parameters comply with courier guidelines
 
 > **Note:** Return QC is currently supported only for **Delhivery** and **Shadowfax**.
+
+---
+
+## What Changed in v2
+
+| Behaviour | v1 `/api/v1/reverse-order-orchestration` | v2 `/api/v2/reverse-order-orchestration` |
+|-----------|------------------------------------------|------------------------------------------|
+| QC on/off | Caller controls `qc_enable` per request; each call can toggle the variant's `qc_enabled` flag | QC eligibility read from variant only; this call never modifies the variant's `qc_enabled` flag |
+| Reference images | Images are saved to the product variant (global) | Images are attached to the specific return order only; variant images are unchanged |
+| Image field location | Top-level in `order_items` (`qc_product_image`) | Inside `order_items[].metadata` (`qc_product_image`) |
+| Variant mutation | Each call may update the variant's QC config as a side effect | Variant is never mutated by this call |
+
+**When to use v2:** Use v2 when:
+- You want to pass a one-time QC reference image that is specific to this return (e.g. a photo of the item taken at the time of return request)
+- You do not want the reverse orchestration call to modify your variant's QC configuration
+- You manage QC enablement at the product level via the Variant API, not per-request
 
 ---
 
