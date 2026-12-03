@@ -173,7 +173,7 @@ QC eligibility in v2 is controlled entirely by the **Variant's `qc_enabled` flag
 ### How to enable QC for a SKU
 
 1. Use the Variant API to set `qc_enabled: true` on the SKU before creating the return
-2. Configure the QC parameters you want checked (brand name, color, size, etc.) in Velocity Shipping under **Settings → Return Quality Check**
+2. Configure the QC parameters you want checked (brand name, color, size, etc.) via the Velocity Shipping UI (**Settings → Return Quality Check**) or via the Variants custom API
 3. When you call `/api/v2/reverse-order-orchestration`, if the variant has `qc_enabled: true`, QC will be triggered automatically
 
 ### Passing per-return QC reference images
@@ -213,7 +213,8 @@ If you omit `metadata.qc_product_image`, the carrier will use the product images
 
 1. **Enable Return QC in Velocity Shipping:** Navigate to Settings → Return Quality Check
 2. **Enable QC at SKU Level:** Use the Variant API to set `qc_enabled: true` for each SKU that requires QC
-3. **Check Courier-level QC Guidelines:** Ensure selected QC parameters comply with courier guidelines
+3. **Configure QC parameters:** Set the attributes to check (brand name, color, size) via the Velocity Shipping UI (**Settings → Return Quality Check**) or via the Variants custom API
+4. **Check Courier-level QC Guidelines:** Ensure selected QC parameters comply with courier guidelines
 
 > **Note:** Return QC is currently supported only for **Delhivery** and **Shadowfax**.
 

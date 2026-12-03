@@ -137,7 +137,7 @@ You can pass up to 3 URLs. Only `qc_product_image` is used if you pass just one;
 ### Q: What's the full setup process for a SKU to have QC on v2 returns?
 
 1. **Enable QC in settings:** Go to Velocity Shipping → **Settings → Return Quality Check** and enable it
-2. **Configure QC parameters:** Select which attributes to check (brand name, color, size) and set up QC questions per carrier
+2. **Configure QC parameters:** Select which attributes to check (brand name, color, size) and set up QC questions per carrier. You can do this via the Velocity Shipping UI (**Settings → Return Quality Check**) or via the Variants custom API.
 3. **Enable QC on the SKU:** Call the Variant API to set `qc_enabled: true` for the SKU
 4. **Create the return:** Call `POST /api/v2/reverse-order-orchestration`. Optionally pass `metadata.qc_product_image` if you have a return-specific reference photo
 
