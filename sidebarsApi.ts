@@ -53,9 +53,10 @@ const sidebars: SidebarsConfig = {
     },
 
     // ── Rates & Finance ──────────────────────────────
-    { type: 'doc', id: 'rates',    label: 'Get Rates' },
-    { type: 'doc', id: 'finance',  label: 'Finance' },
-    { type: 'doc', id: 'reports',  label: 'Reports' },
+    { type: 'doc', id: 'rates',                label: 'Get Rates' },
+    { type: 'doc', id: 'finance',              label: 'Finance' },
+    { type: 'doc', id: 'weight-discrepancies', label: 'Weight Discrepancies' },
+    { type: 'doc', id: 'reports',              label: 'Reports' },
 
     // ── Webhooks & Reference ─────────────────────────
     { type: 'doc', id: 'webhooks',        label: 'Webhooks' },
