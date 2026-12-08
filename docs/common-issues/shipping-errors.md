@@ -248,6 +248,8 @@ Carriers have strict limits on package weight and dimensions.
 
 ### Dimension Errors
 
+#### Maximum Dimension Exceeded
+
 | Error Message | Meaning |
 |---|---|
 | `Largest value of dimension exceeds max allowed value - [MAX_CM]` | Package dimensions exceed carrier limits |
@@ -257,6 +259,26 @@ Carriers have strict limits on package weight and dimensions.
 - Check carrier dimension limits (typically max 75cm × 55cm × 35cm for standard)
 - For oversized packages, contact your account manager for special handling
 - Consider splitting into multiple packages if possible
+
+---
+
+#### Minimum Dimension Not Met (India Post)
+
+| Error on Velocity | Meaning |
+|---|---|
+| `Package dimensions do not meet the minimum requirements for this carrier` | One or more package dimensions are below India Post's minimum allowed size |
+
+India Post's **BUSINESS_PARCEL** service enforces minimum dimension requirements:
+
+| Dimension | Minimum |
+|---|---|
+| Length | 14 cm |
+| Breadth | 9 cm |
+| Height | 1 cm |
+
+**How to Fix:**
+- Update the package dimensions in the order to meet India Post's minimums
+- If your actual package is genuinely smaller than 14 × 9 × 1 cm, use a different carrier for this shipment — India Post cannot be used for undersized packages
 
 ---
 
