@@ -38,7 +38,7 @@ Authorization: Bearer your_token_here
 | `/custom/api/v1/warehouse` | Create warehouse |
 | `/custom/api/v1/serviceability` | Check serviceability |
 | `/custom/api/v1/forward-order-orchestration` | Create forward shipment |
-| `/custom/api/v1/reverse-order-orchestration` | Create reverse pickup |
+| `/custom/api/v2/reverse-order-orchestration` | Create reverse pickup |
 | `/custom/api/v1/cancel-order` | Cancel shipment |
 | `/custom/api/v1/order-tracking` | Track shipment |
 | `/custom/api/v1/rates` | Get shipping rates |
