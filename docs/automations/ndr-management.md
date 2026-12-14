@@ -471,7 +471,6 @@ This ensures each outreach is contextual to the current attempt rather than gene
 ## Need Help?
 
 If you couldn't find your answer here:
-- **Email:** support.shipping@velocity.in
-- **Chat:** Use the chat widget in your Velocity Shipping dashboard
+- **Vector chat:** Use Vector chat on your Velocity dashboard
 
 [Back to Automations Overview](./)

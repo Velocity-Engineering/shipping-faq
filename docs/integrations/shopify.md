@@ -246,7 +246,7 @@ The tags will sync to Shopify automatically (if Sync Tags is ON).
 ### Q: Why are my tags appearing twice?
 **A:** This usually happens when "Sync Tags" is enabled. Tags go Shopify → Velocity Shipping → back to Shopify.
 
-**Solution:** This is normal behavior for two-way sync. If you only want one direction, contact support for advanced configuration.
+**Solution:** This is normal behavior for two-way sync. If you only want one direction, ask in Vector chat on your Velocity dashboard for advanced configuration.
 
 ---
 
@@ -379,7 +379,7 @@ If you need labels for record-keeping, download and save them before delivery or
 1. **Check connection:** Go to Integrations → Shopify and verify the connection is active
 2. **Re-authorize:** If needed, disconnect and reconnect your Shopify store
 3. **Check order status:** Make sure orders match your "Pull Order Status" setting
-4. **Contact support:** If issues persist, reach out to us
+4. **Ask in Vector chat on your Velocity dashboard:** If issues persist, reach out to us
 
 ---
 
@@ -585,5 +585,4 @@ These settings control what status appears in Shopify at each shipping stage.
 ## Need More Help?
 
 If you couldn't find your answer here:
-- **Email:** support.shipping@velocity.in
-- **Chat:** Use the chat widget in your Velocity Shipping dashboard
+- **Vector chat:** Use Vector chat on your Velocity dashboard

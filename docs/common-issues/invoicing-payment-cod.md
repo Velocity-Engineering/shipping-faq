@@ -17,6 +17,8 @@ For a full reference on how billing works in Velocity, see the [Billing & Paymen
 2. [Payment / wallet issues](#2-payment--wallet-issues)
 3. [COD remittance issues](#3-cod-remittance-issues)
 4. [Shipping blocked due to billing](#4-shipping-blocked-due-to-billing)
+5. [Payments, COD Remittance or Rate Card section not visible](#5-payments-cod-remittance-or-rate-card-section-not-visible)
+6. [COD settlement missing or late](#6-cod-settlement-missing-or-late)
 
 ---
 
@@ -36,7 +38,7 @@ For a full reference on how billing works in Velocity, see the [Billing & Paymen
 **How to investigate:**
 1. Go to **Payments → Ledger** for a line-by-line view of all debits and credits
 2. Each entry shows the charge type, amount, and associated shipment or order
-3. If a charge still seems incorrect after reviewing, contact support with the ledger entry reference
+3. If a charge still seems incorrect after reviewing, ask in Vector chat on your Velocity dashboard with the ledger entry reference
 
 ---
 
@@ -49,7 +51,7 @@ For a full reference on how billing works in Velocity, see the [Billing & Paymen
 | Monthly | 1st of each month |
 | Fortnightly | 1st and 16th of each month |
 
-Invoices are available in **Payments → Invoices**. You can download them as PDF. If your invoice date has passed and you can't find it, contact support.
+Invoices are available in **Payments → Invoices**. You can download them as PDF. If your invoice date has passed and you can't find it, ask in Vector chat on your Velocity dashboard.
 
 ---
 
@@ -69,7 +71,7 @@ Invoices are available in **Payments → Invoices**. You can download them as PD
 | After carrier pickup / in transit | Forward shipping charge applies (carrier already collected it) |
 | After RTO | RTO charge applies 72 hours after the RTO event |
 
-If you believe a charge was applied incorrectly, contact support with the AWB number.
+If you believe a charge was applied incorrectly, ask in Vector chat on your Velocity dashboard with the AWB number.
 
 ---
 
@@ -87,11 +89,11 @@ If you believe a charge was applied incorrectly, contact support with the AWB nu
 
 | Payment Method | Expected Update |
 |----------------|----------------|
-| Online (Razorpay / Cashfree) | Instant — if not updated within 5 minutes, contact support |
+| Online (Razorpay / Cashfree) | Instant — if not updated within 5 minutes, ask in Vector chat on your Velocity dashboard |
 | NEFT / Bank Transfer | 1–2 business days — share your UTR number with support to expedite |
-| Credit Note | Instant — contact support if not reflecting |
+| Credit Note | Instant — ask in Vector chat on your Velocity dashboard if not reflecting |
 
-If payment is confirmed by your bank but not reflected after the above timeline, email support.shipping@velocity.in with: payment screenshot, amount, date, and UTR/transaction reference.
+If payment is confirmed by your bank but not reflected after the above timeline, ask in Vector chat on your Velocity dashboard with: payment screenshot, amount, date, and UTR/transaction reference.
 
 ---
 
@@ -100,7 +102,7 @@ If payment is confirmed by your bank but not reflected after the above timeline,
 **A:**
 1. Wait 30 minutes — most failed transactions are auto-refunded by the payment gateway
 2. Check your bank app for a pending refund
-3. If no refund after 3 business days, contact support with:
+3. If no refund after 3 business days, ask in Vector chat on your Velocity dashboard with:
    - Transaction ID (from the payment page or bank statement)
    - Amount and date
    - Bank account / UPI / card used
@@ -115,7 +117,7 @@ If payment is confirmed by your bank but not reflected after the above timeline,
    - **Weight discrepancy** — carrier reported higher actual weight than declared
    - **RTO charge** — applied 72 hours after an RTO event, may appear days after the original delivery failed
    - **VAS charges** — WhatsApp / AI call charges from Automations
-3. If a deduction still seems wrong, contact support with the ledger entry reference
+3. If a deduction still seems wrong, ask in Vector chat on your Velocity dashboard with the ledger entry reference
 
 ---
 
@@ -167,7 +169,7 @@ To check your configuration:
 - Bank account is not verified or inactive
 - Bank details are incorrect
 
-**Fix:** Go to **Settings → Bank Accounts**, verify your primary bank account is correct and marked as active/approved. If details need updating, contact support — bank account changes typically require verification.
+**Fix:** Go to **Settings → Bank Accounts**, verify your primary bank account is correct and marked as active/approved. If details need updating, ask in Vector chat on your Velocity dashboard — bank account changes typically require verification.
 
 ---
 
@@ -202,19 +204,13 @@ To check your configuration:
 
 ---
 
-## Need Help?
-
-- **Email:** support.shipping@velocity.in
-- **Live Chat:** Click the chat icon in your Velocity Shipping dashboard
-- **Account Manager:** For billing-specific queries and credit limit requests
-
-For payment and billing issues, always include the **invoice number**, **UTR/transaction reference**, or **settlement ID** to help our team locate the record quickly.
-
 ---
 
-## Payments, COD Remittance or Rate Card section not visible
+## 5. Payments, COD Remittance or Rate Card Section Not Visible
 
-Most likely cause: your user does not have Financial Data Access. Without it, Payments, COD Remittance, Rate Card, shipping charges and remittance reports are hidden.
+### Q: Payments, COD Remittance or Rate Card section is not visible. What should I do?
+
+**A:** Most likely cause: your user does not have Financial Data Access. Without it, Payments, COD Remittance, Rate Card, shipping charges and remittance reports are hidden.
 
 How to fix:
 1. Ask your account admin to enable it: Settings > User Management > find your user > Edit > turn on Financial Data Access.
@@ -224,12 +220,23 @@ If you are the account owner and the section is still missing:
 - Do a hard refresh: Ctrl + Shift + R (Cmd + Shift + R on Mac).
 - Try a different browser.
 - If you have sub-accounts, check that you are on the right account.
-- If it is still missing, ask in Vector chat and say which section is missing.
+- If it is still missing, ask in Vector chat on your Velocity dashboard and say which section is missing.
 
 ---
 
-## COD settlement missing or late
+## 6. COD Settlement Missing or Late
 
-A missing or late COD settlement is a finance query. Raise it from Vector chat; Velocity checks the payout cycle and ledger with the Finance team.
+### Q: My COD settlement is missing or late. What should I do?
+
+**A:** A missing or late COD settlement is a finance query. Raise a ticket from Vector chat on your Velocity dashboard; Velocity checks the payout cycle and ledger with the Finance team.
 
 COD, credit note and ledger queries are resolved within 4 days.
+
+---
+
+## Need Help?
+
+- **Vector chat:** Use Vector chat on your Velocity dashboard
+- **Account Manager:** For billing-specific queries and credit limit requests
+
+For payment and billing issues, always include the **invoice number**, **UTR/transaction reference**, or **settlement ID** to help our team locate the record quickly.

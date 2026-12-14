@@ -8,7 +8,7 @@ description: Understanding and resolving common shipping errors from carrier int
 
 > Understanding carrier error messages and how to resolve them
 
-When creating shipments, you may encounter errors from our carrier partners (3PL providers). This guide explains the most common errors and how to fix them, helping you resolve issues quickly without needing to contact support.
+When creating shipments, you may encounter errors from our carrier partners (3PL providers). This guide explains the most common errors and how to fix them, helping you resolve issues quickly without needing to ask in Vector chat on your Velocity dashboard.
 
 > **Note:** Velocity now shows standardised, user-friendly error messages instead of raw carrier error strings. The error messages listed under **"Error on Velocity"** are what you'll see in the Manifest Attempts tab and order status. Some less common errors may still appear as raw carrier messages — these are listed separately.
 
@@ -135,10 +135,10 @@ These errors occur when the carrier cannot service a particular pincode or route
 
 | Error on Velocity | Meaning |
 |---|---|
-| `Warehouse not activated. Please contact support team to get your warehouse activated` | No shipping route is configured between your origin and destination; warehouse setup is incomplete with this carrier |
+| `Warehouse not activated. Please ask in Vector chat on your Velocity dashboard team to get your warehouse activated` | No shipping route is configured between your origin and destination; warehouse setup is incomplete with this carrier |
 
 **How to Fix:**
-- **Raise a support ticket** — Velocity will activate the warehouse configuration with the carrier
+- **Raise a ticket from Vector chat on your Velocity dashboard** — Velocity will activate the warehouse configuration with the carrier
 
 **Errors that may still appear as raw carrier messages:**
 
@@ -332,7 +332,7 @@ These occur when trying to create shipments that already exist.
 
 Issues related to warehouse configuration and pickup setup.
 
-> **Note:** Warehouse and pickup errors are typically configuration issues on **Velocity's side**. If you encounter any of the errors below, please **raise a support ticket** and our team will resolve it for you.
+> **Note:** Warehouse and pickup errors are typically configuration issues on **Velocity's side**. If you encounter any of the errors below, please **raise a ticket from Vector chat on your Velocity dashboard** and our team will resolve it for you.
 
 ### Warehouse Not Configured
 
@@ -343,7 +343,7 @@ Issues related to warehouse configuration and pickup setup.
 | `client is not active` | Your account with the carrier is inactive |
 
 **How to Fix:**
-- **Raise a support ticket** - Velocity will register/activate your warehouse with the carrier
+- **Raise a ticket from Vector chat on your Velocity dashboard** - Velocity will register/activate your warehouse with the carrier
 - Include your warehouse name and the carrier name in the ticket
 
 ---
@@ -362,7 +362,7 @@ Issues related to warehouse configuration and pickup setup.
 
 **How to Fix:**
 - These may resolve automatically — retry after a few minutes
-- If persistent, **raise a support ticket** — Velocity will replenish the AWB pool or refresh the carrier credentials
+- If persistent, **raise a ticket from Vector chat on your Velocity dashboard** — Velocity will replenish the AWB pool or refresh the carrier credentials
 - Include the carrier name and error message in the ticket
 
 ---
@@ -381,7 +381,7 @@ Common causes include:
 
 **What to do:**
 - The block is managed at the carrier's end and cannot be lifted from the Velocity dashboard
-- **Raise a support ticket** or contact the Velocity OPs team — they will coordinate with the carrier to resolve the block
+- **Raise a ticket from Vector chat on your Velocity dashboard** or contact the Velocity OPs team — they will coordinate with the carrier to resolve the block
 - As an immediate workaround, adjust your courier rules to use an alternative carrier while the block is active
 
 ---
@@ -428,7 +428,7 @@ These are typically temporary issues that resolve on retry.
 
 **How to Fix:**
 - Retry after 5-10 minutes
-- If the error persists for more than 30 minutes, contact support
+- If the error persists for more than 30 minutes, ask in Vector chat on your Velocity dashboard
 
 ---
 
@@ -436,7 +436,7 @@ These are typically temporary issues that resolve on retry.
 
 | Error Message | Meaning |
 |---|---|
-| `Package creation API error. Package might be saved. Please contact support.` | Order may have partially saved |
+| `Package creation API error. Package might be saved. Please ask in Vector chat on your Velocity dashboard.` | Order may have partially saved |
 | `Cannot read properties of null (reading 'getFullAddress')` | Missing address data |
 | `Exception encountered from Promise Engine Cause: [Address Id creation failed]` | Address processing failed |
 | `There is some error in create shipment request. Please contact oncall team.` | General shipment creation error |
@@ -444,7 +444,7 @@ These are typically temporary issues that resolve on retry.
 **How to Fix:**
 - Check if the shipment was partially created before retrying
 - Review order data for any missing or malformed fields
-- Contact support with the full error message if unresolved
+- Ask in Vector chat on your Velocity dashboard with the full error message if unresolved
 
 ---
 
@@ -531,7 +531,7 @@ Your rule's mode (Cheapest, Fastest, or Recommended) evaluated all eligible carr
 
 ### Still can't explain it?
 
-Contact support with:
+Ask in Vector chat on your Velocity dashboard with:
 - The order ID
 - The carrier you expected
 - A screenshot of what you see in the "Not eligible" panel or Manifest Attempts tab
@@ -564,16 +564,16 @@ Contact support with:
 | Duplicate order | Check if already manifested |
 | Courier API unavailable | Wait 5 mins and retry |
 | Wrong carrier assigned | Check Manifest Attempts tab for errors from preferred carrier |
-| Carrier not assigning despite rules | Carrier may have an operational block — raise a support ticket |
+| Carrier not assigning despite rules | Carrier may have an operational block — raise a ticket from Vector chat on your Velocity dashboard |
 | Warehouse/AWB errors | Raise support ticket - Velocity will fix |
 
 ### When to Contact Support
 
-Contact support if:
+Ask in Vector chat on your Velocity dashboard if:
 - **Warehouse or pickup errors** - These are Velocity's responsibility to fix
 - **Carrier operational block** - OPs team must coordinate with the carrier to lift the block
 - Error persists after 3+ retries over 30 minutes
-- You see "contact support" in the error message
+- You see "ask in Vector chat on your Velocity dashboard" in the error message
 - Account/credential issues
 - Partial shipment creation errors
 
@@ -588,8 +588,7 @@ Contact support if:
 ## Need More Help?
 
 If you couldn't find your answer here:
-- **Email:** support.shipping@velocity.in
-- **Chat:** Use the chat widget in your Velocity Shipping dashboard
+- **Vector chat:** Use Vector chat on your Velocity dashboard
 - **Account Manager:** Contact your dedicated account manager
 
 Our support team is available to help resolve shipping issues quickly!

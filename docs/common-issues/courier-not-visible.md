@@ -108,8 +108,7 @@ If the destination pincode you're shipping to is **not** in the carrier's High P
 
 ## Need Help?
 
-- **Email:** support.shipping@velocity.in
-- **Live Chat:** Click the chat icon in your Velocity Shipping dashboard
+- **Vector chat:** Use Vector chat on your Velocity dashboard
 - **Account Manager:** For carrier enablement or configuration changes
 
 Include the **destination pincode**, **order weight**, and **payment mode** (COD/Prepaid) when contacting support for faster diagnosis.

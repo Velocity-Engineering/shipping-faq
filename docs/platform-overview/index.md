@@ -165,7 +165,7 @@ Delivered ✓            OR         Delivery failed → NDR raised
 2. **Sync settings** — Confirm which order statuses trigger sync
 3. **Order age** — Some integrations only sync orders placed after the connection date
 4. **Re-authenticate** — If the connection was recently disrupted, reconnect the store
-5. Contact support if orders still aren't syncing after checking the above
+5. Ask in Vector chat on your Velocity dashboard if orders still aren't syncing after checking the above
 
 ---
 
@@ -204,6 +204,5 @@ For full status reference, see [Tracking & Order Status](/tracking).
 
 ## Need Help?
 
-- **Email:** support.shipping@velocity.in
-- **Live Chat:** Click the chat icon in your dashboard
+- **Vector chat:** Use Vector chat on your Velocity dashboard
 - **Account Manager:** For onboarding and account setup help

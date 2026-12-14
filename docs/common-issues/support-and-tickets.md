@@ -21,7 +21,7 @@ Always share the AWB. Tickets without a valid AWB are closed.
 
 Share your evidence (images, videos, customer messages) when you raise the ticket.
 
-Follow three steps: raise a ticket, share evidence, track the ticket.
+Follow three steps: raise a ticket from Vector chat on your Velocity dashboard, share evidence, track the ticket.
 
 ## Ticket resolution times
 

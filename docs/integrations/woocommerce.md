@@ -315,7 +315,7 @@ If you need labels for record-keeping, download and save them before delivery or
 2. **Check API keys:** Your WooCommerce REST API keys may have expired
 3. **Check order status:** Make sure orders match your "Pull Order Status" setting
 4. **Check site URL:** Your WooCommerce site URL must be accessible
-5. **Contact support:** If issues persist, reach out to us
+5. **Ask in Vector chat on your Velocity dashboard:** If issues persist, reach out to us
 
 ---
 
@@ -568,5 +568,4 @@ These settings control what status is set in WooCommerce when shipment status ch
 ## Need More Help?
 
 If you couldn't find your answer here:
-- **Email:** support.shipping@velocity.in
-- **Chat:** Use the chat widget in your Velocity Shipping dashboard
+- **Vector chat:** Use Vector chat on your Velocity dashboard

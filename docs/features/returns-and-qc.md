@@ -16,6 +16,12 @@ description: How to manage reverse shipments, quality checks, and return workflo
 3. [Quality Check (QC) on Returns](#3-quality-check-qc-on-returns)
 4. [Tracking Returns](#4-tracking-returns)
 5. [Common Issues](#5-common-issues)
+6. [Receiving an RTO](#6-receiving-an-rto)
+7. [Wrong or Missing Items in an RTO](#7-wrong-or-missing-items-in-an-rto)
+8. [Revoking or Cancelling an RTO](#8-revoking-or-cancelling-an-rto)
+9. [RTO Taking Too Long](#9-rto-taking-too-long)
+10. [Reverse Pickup Not Done](#10-reverse-pickup-not-done)
+11. [Reverse QC Disputes](#11-reverse-qc-disputes)
 
 ---
 
@@ -81,7 +87,7 @@ This visibility helps you understand *why* a carrier is unavailable rather than 
 **A:**
 1. Check the reason shown next to each carrier
 2. Verify the customer's pincode using **Tools → Serviceability**
-3. If the pincode is serviceable but the carrier is still ineligible, contact support with the order ID — there may be a configuration issue on your account
+3. If the pincode is serviceable but the carrier is still ineligible, ask in Vector chat on your Velocity dashboard with the order ID — there may be a configuration issue on your account
 
 ---
 
@@ -96,7 +102,7 @@ This visibility helps you understand *why* a carrier is unavailable rather than 
 2. Click **Request RTO**
 3. Confirm the action
 
-Note: Not all carriers support mid-transit RTO requests. If the option isn't available, contact support.
+Note: Not all carriers support mid-transit RTO requests. If the option isn't available, ask in Vector chat on your Velocity dashboard.
 
 ---
 
@@ -176,41 +182,16 @@ RTO / Reverse Delivered to Your Warehouse ✓
 
 ## 5. Common Issues
 
-### Q: I requested a reverse pickup but the carrier isn't collecting.
-**A:**
-1. Confirm the carrier services the customer's pincode for reverse pickup — check Tools → Serviceability
-2. Verify the customer's address and phone number in the shipment are correct
-3. Ensure the pickup was scheduled (check shipment status)
-4. If 24 hours have passed with no collection, contact support with the AWB number
-
----
-
-### Q: The customer received the wrong or damaged item. What's the process?
-**A:**
-1. Create a **Reverse Pickup** shipment to collect the incorrect item
-2. Once returned and inspected, ship the correct replacement as a new forward shipment
-3. If the damage was caused during forward delivery, contact support to raise a carrier claim
-
----
-
 ### Q: Can I track QC check results?
 **A:** Yes. QC results (pass/fail, agent notes, images) are available in the shipment details drawer under the **QC** tab for carriers that support it (Delhivery, Shadowfax).
 
 ---
 
-## Need Help?
+## 6. Receiving an RTO
 
-- **Email:** support.shipping@velocity.in
-- **Live Chat:** Click the chat icon in your dashboard
-- **Account Manager:** To enable QC on returns or configure reverse logistics
+### Q: What should I check when receiving an RTO?
 
-Include the **AWB number** in all return-related support queries.
-
----
-
-## Receiving an RTO: inspect before opening
-
-Before opening an RTO, check the packaging, the AWB and the visible condition.
+**A:** Before opening an RTO, check the packaging, the AWB and the visible condition.
 
 If something looks wrong, accept the parcel and write remarks on the POD. Then record a 360° opening video showing the full package, label and contents.
 
@@ -218,14 +199,16 @@ Never open a damaged or tampered RTO without recording it.
 
 Courier exceptions at receipt:
 - **Bluedart:** reject the shipment and write remarks on the POD.
-- **Xpressbees:** if the packet is tampered or re-taped with Xpressbees tape, reject it and raise a ticket with images.
+- **Xpressbees:** if the packet is tampered or re-taped with Xpressbees tape, reject it and raise a ticket from Vector chat on your Velocity dashboard with images.
 - **Shadowfax:** if the RTO delivery is OTP-based, record the issue on the delivery agent's device.
 
 ---
 
-## Wrong or missing items in an RTO
+## 7. Wrong or Missing Items in an RTO
 
-Raise the dispute from Vector chat within 48 hours of receiving the RTO.
+### Q: What do I do if wrong or missing items arrive in an RTO?
+
+**A:** Raise the dispute from Vector chat on your Velocity dashboard within 48 hours of receiving the RTO.
 
 Proof to share:
 - 360° unboxing video showing all sides and the label
@@ -241,11 +224,18 @@ Courier closure time: 7 to 10 days for most couriers. Bluedart 21 days; Amazon A
 
 RTO liability is capped at ₹2,500 or 100% of order value, whichever is lower.
 
+**For wrong or damaged items received in a forward delivery** (where the customer received the wrong item):
+1. Create a **Reverse Pickup** shipment to collect the incorrect item
+2. Once returned and inspected, ship the correct replacement as a new forward shipment
+3. If the damage was caused during forward delivery, ask in Vector chat on your Velocity dashboard to raise a carrier claim
+
 ---
 
-## Revoking or cancelling an RTO
+## 8. Revoking or Cancelling an RTO
 
-An RTO can be revoked only if you request it within 5 hours of the shipment being marked RTO. Velocity then shares the request with the courier immediately.
+### Q: Can I revoke or cancel an RTO?
+
+**A:** An RTO can be revoked only if you request it within 5 hours of the shipment being marked RTO. Velocity then shares the request with the courier immediately.
 
 After 5 hours, once the status is RTO In-Transit, a revoke isn't possible.
 
@@ -255,28 +245,47 @@ RTO tickets are resolved within 7 days.
 
 ---
 
-## RTO taking too long to reach you
+## 9. RTO Taking Too Long
 
-If an RTO is past its promised date, Velocity escalates to the courier and tracks it until it is delivered back to you. RTO tickets are resolved within 7 days.
+### Q: What if an RTO is taking too long to reach me?
 
-For an RTO with no update for 5 or more days, raise a "shipment stuck" ticket. These are resolved within 10 days.
+**A:** If an RTO is past its promised date, Velocity escalates to the courier and tracks it until it is delivered back to you. RTO tickets are resolved within 7 days.
+
+For an RTO with no update for 5 or more days, raise a ticket from Vector chat on your Velocity dashboard for a "shipment stuck" issue. These are resolved within 10 days.
 
 ---
 
-## Reverse pickup not done
+## 10. Reverse Pickup Not Done
 
-If a reverse pickup has not happened, Velocity expedites it within 24 to 48 hours.
+### Q: What do I do if a reverse pickup hasn't happened?
 
-Delayed reverse shipments are escalated to the courier.
+**A:** First, check the following:
+1. Confirm the carrier services the customer's pincode for reverse pickup — check Tools → Serviceability
+2. Verify the customer's address and phone number in the shipment are correct
+3. Ensure the pickup was scheduled (check shipment status)
+4. If 24 hours have passed with no collection, raise a ticket from Vector chat on your Velocity dashboard with the AWB number
+
+If a reverse pickup has still not happened, Velocity expedites it within 24 to 48 hours and escalates to the courier.
 
 Return tickets are resolved within 4 days.
 
 ---
 
-## Reverse QC disputes
+## 11. Reverse QC Disputes
 
-Raise a reverse QC dispute within 48 hours.
+### Q: How do I raise a reverse QC dispute?
+
+**A:** Raise a reverse QC dispute from Vector chat on your Velocity dashboard within 48 hours.
 
 Proof: a 360° opening video and POD remarks. Xpressbees also needs the flyer barcode.
 
 Courier closure time: 7 to 10 days.
+
+---
+
+## Need Help?
+
+- **Vector chat:** Use Vector chat on your Velocity dashboard
+- **Account Manager:** To enable QC on returns or configure reverse logistics
+
+Include the **AWB number** in all return-related support queries.

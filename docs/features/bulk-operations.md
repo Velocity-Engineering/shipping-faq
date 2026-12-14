@@ -228,7 +228,7 @@ Velocity enforces a limit on concurrent and frequent download/report generation 
 2. **Avoid duplicate requests** — check if a download job is already running before queuing another
 3. **Stagger large downloads** — if you regularly need multiple large reports, schedule them at different times
 
-If you are hitting the rate limit frequently due to legitimate high-volume needs, contact support to discuss options for your account.
+If you are hitting the rate limit frequently due to legitimate high-volume needs, ask in Vector chat on your Velocity dashboard to discuss options for your account.
 
 ---
 
@@ -248,7 +248,7 @@ If you are hitting the rate limit frequently due to legitimate high-volume needs
 
 ### Why are some orders showing as "Processing"?
 
-Orders are processed in batches. Large uploads may take a few minutes. If orders remain in "Processing" for more than 30 minutes, please contact support.
+Orders are processed in batches. Large uploads may take a few minutes. If orders remain in "Processing" for more than 30 minutes, please ask in Vector chat on your Velocity dashboard.
 
 ### Labels are not generating for some shipments
 
@@ -264,7 +264,7 @@ This can happen if:
 - Bulk actions are processed asynchronously
 - Large batches may take several minutes
 - Refresh the page after a few minutes to check status
-- If stuck for more than 30 minutes, contact support
+- If stuck for more than 30 minutes, ask in Vector chat on your Velocity dashboard
 
 ---
 
@@ -297,6 +297,4 @@ This can happen if:
 ## Need Help?
 
 If you couldn't find your answer here:
-- **Email**: support.shipping@velocity.in
-- **Chat**: Use the chat widget in your Velocity Shipping dashboard
-- **Help Center**: Visit our help center for more guides
+- **Vector chat:** Use Vector chat on your Velocity dashboard

@@ -21,6 +21,10 @@ This guide covers everything you need to know about weight discrepancies in Velo
 7. [Timelines & Auto-Acceptance](#7-timelines--auto-acceptance)
 8. [Troubleshooting Common Issues](#8-troubleshooting-common-issues)
 9. [Best Practices](#9-best-practices)
+10. [Declared, Volumetric and Chargeable Weight](#10-declared-volumetric-and-chargeable-weight)
+11. [Weight Mismatch Alert](#11-weight-mismatch-alert)
+12. [Editing Declared Weight Before Pickup](#12-editing-declared-weight-before-pickup)
+13. [Avoiding Discrepancy Charges](#13-avoiding-discrepancy-charges)
 
 ---
 
@@ -41,20 +45,6 @@ Common reasons include:
 | **Packaging materials** | Weight of boxes, bubble wrap, fillers not accounted for |
 | **Measurement variance** | Slight differences between weighing scales |
 | **Dimensional rounding** | Courier's dimension measurement differs from yours |
-
-### What is volumetric weight?
-
-Volumetric weight (also called dimensional weight) is calculated from your package dimensions:
-
-```
-Volumetric Weight = (Length × Width × Height) / 5000
-```
-
-Where dimensions are in centimeters and result is in kilograms.
-
-**The chargeable weight is the higher of:**
-- Dead weight (actual weight on scale)
-- Volumetric weight (calculated from dimensions)
 
 ### What measurements does the courier capture?
 
@@ -329,7 +319,7 @@ No, once a discrepancy is auto-accepted, the decision is final and cannot be dis
 **Possible reasons:**
 - Images are being loaded (wait a moment)
 - Carrier didn't capture images for this shipment
-- Technical issue (contact support)
+- Technical issue (ask in Vector chat on your Velocity dashboard)
 
 ### Bulk dispute not working
 
@@ -400,7 +390,9 @@ No, once a discrepancy is auto-accepted, the decision is final and cannot be dis
 
 ---
 
-## Declared, volumetric and chargeable weight
+## 10. Declared, Volumetric and Chargeable Weight
+
+### What are declared, volumetric and chargeable weights?
 
 Declared weight: the weight you enter when creating the order, measured on a scale for the packed parcel.
 
@@ -418,7 +410,9 @@ Weigh and measure every parcel and declare the actual weight. For light but bulk
 
 ---
 
-## Weight Mismatch Alert
+## 11. Weight Mismatch Alert
+
+### What is a Weight Mismatch Alert?
 
 A Weight Mismatch Alert means that, based on past shipments of the SKU, the weight historically charged (the higher of volumetric weight and dead weight) differs from the weight you entered for this shipment.
 
@@ -430,7 +424,9 @@ You can accept the recommended (historically charged) weight:
 
 ---
 
-## Editing declared weight before pickup
+## 12. Editing Declared Weight Before Pickup
+
+### How do I edit the declared weight before pickup?
 
 When editing is allowed:
 - Pending / New status (not yet assigned to a courier, in the New tab): fully editable.
@@ -447,7 +443,9 @@ If the courier measures a different weight at pickup or at the hub, a discrepanc
 
 ---
 
-## Avoiding discrepancy charges
+## 13. Avoiding Discrepancy Charges
+
+### How do I avoid discrepancy charges?
 
 Declare the actual packed weight and dimensions, including packaging, when you create the shipment. A product-only or estimated weight leads to discrepancy charges.
 
@@ -458,6 +456,4 @@ Weight dispute tickets are resolved within 4 days.
 ## Need Help?
 
 If you couldn't find your answer here:
-- **Email**: support.shipping@velocity.in
-- **Chat**: Use the chat widget in your Velocity Shipping dashboard
-- **Help Center**: Visit our help center for more guides
+- **Vector chat:** Use Vector chat on your Velocity dashboard

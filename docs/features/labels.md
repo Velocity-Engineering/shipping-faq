@@ -207,7 +207,7 @@ Turn off the **Show All Products in Label** option. Labels will return to showin
 1. **Try downloading again**: Sometimes the first download fails
 2. **Clear browser cache**: Old cached data might interfere
 3. **Try a different browser**: Some PDF viewers work better than others
-4. **Contact support**: If the issue persists with multiple labels
+4. **Ask in Vector chat on your Velocity dashboard**: If the issue persists with multiple labels
 
 ### The barcode on my label won't scan
 
@@ -291,7 +291,7 @@ Yes! COD orders automatically display a "COD" indicator and the collection amoun
 
 ### Can I print labels in different languages?
 
-Currently, labels are generated in English. Contact support if you need regional language support.
+Currently, labels are generated in English. Ask in Vector chat on your Velocity dashboard if you need regional language support.
 
 ### How do I reprint a damaged label?
 
@@ -317,6 +317,4 @@ Yes! All users can download shipping labels, including child accounts without bu
 ## Need Help?
 
 If you couldn't find your answer here:
-- **Email**: support.shipping@velocity.in
-- **Chat**: Use the chat widget in your Velocity Shipping dashboard
-- **Help Center**: Visit our help center for more guides
+- **Vector chat:** Use Vector chat on your Velocity dashboard

@@ -273,7 +273,7 @@ Contact your account manager to enable this.
 1. **RTO timing** - RTO charges appear when RTO happens, not when order was placed
 2. **Credit notes** - Check if any credits were applied
 3. **Weight differences** - Review any weight discrepancy charges
-4. **Still confused?** - Contact support with your invoice number
+4. **Still confused?** - Ask in Vector chat on your Velocity dashboard with your invoice number
 
 ---
 
@@ -284,7 +284,7 @@ Contact your account manager to enable this.
 - Your credit limit is exhausted (for postpaid)
 - Your account needs verification
 
-Contact support to resolve this quickly.
+Ask in Vector chat on your Velocity dashboard to resolve this quickly.
 
 ---
 
@@ -295,7 +295,7 @@ Contact support to resolve this quickly.
 - **Cancelled after pickup** - Forward charge applies (carrier already picked it up)
 - **Returned (RTO)** - RTO charge applies after 72 hours
 
-If you believe a charge is incorrect, contact support with the AWB number.
+If you believe a charge is incorrect, ask in Vector chat on your Velocity dashboard with the AWB number.
 
 ---
 
@@ -322,7 +322,7 @@ To update the business address shown on future invoices, contact your account ma
 | KYC completed | Your identity documents have been submitted and verified |
 | Account activated | An admin has manually activated your account in the Velocity back office |
 
-Completing KYC does not automatically activate your account. If you have finished KYC but still cannot ship, contact support — the Velocity ops team will activate your account in the admin panel. You do not need to re-submit documents.
+Completing KYC does not automatically activate your account. If you have finished KYC but still cannot ship, ask in Vector chat on your Velocity dashboard — the Velocity ops team will activate your account in the admin panel. You do not need to re-submit documents.
 
 ---
 
@@ -344,7 +344,7 @@ Completing KYC does not automatically activate your account. If you have finishe
 3. Upload the corrected document
 4. Re-submit — verification typically takes 1–2 business days
 
-If the rejection reason is unclear or you have submitted the correct document and it was still rejected, email support.shipping@velocity.in with your account email and the document you are trying to submit.
+If the rejection reason is unclear or you have submitted the correct document and it was still rejected, ask in Vector chat on your Velocity dashboard with your account email and the document you are trying to submit.
 
 ---
 
@@ -373,7 +373,7 @@ Re-initiation is a request, not an automatic reset. The compliance team will con
 To investigate:
 1. Open the order in Velocity and check the **activity/audit log** — all manual edits to the COD amount are recorded with timestamps and user details
 2. Confirm with your team whether a manual adjustment was made
-3. If you suspect an unauthorized change, contact support with the order ID and we will review the audit trail
+3. If you suspect an unauthorized change, ask in Vector chat on your Velocity dashboard with the order ID and we will review the audit trail
 
 ---
 
@@ -392,7 +392,7 @@ To investigate:
 
 ### Q: I'm an existing merchant but I want to renegotiate my rates. What should I do?
 
-**A:** Contact your assigned KAM directly, or email support.shipping@velocity.in with the subject line "Rate Revision Request". Include your current monthly volume and the rate improvement you are looking for. Rate revisions are reviewed quarterly.
+**A:** Contact your assigned KAM directly, or ask in Vector chat on your Velocity dashboard with the subject line "Rate Revision Request". Include your current monthly volume and the rate improvement you are looking for. Rate revisions are reviewed quarterly.
 
 ---
 
@@ -401,7 +401,7 @@ To investigate:
 **A:**
 1. Check your original onboarding email — the KAM's name and contact details are usually included
 2. Log in and go to **Settings → Account** — the assigned KAM may be listed there
-3. If you cannot find the information, email support.shipping@velocity.in with your account email and ask to be connected to your KAM
+3. If you cannot find the information, ask in Vector chat on your Velocity dashboard with your account email and ask to be connected to your KAM
 
 ---
 
@@ -410,9 +410,9 @@ To investigate:
 **A:** You can reach your KAM via:
 - **Email**: their email address shared during onboarding
 - **Slack/WhatsApp**: if a direct channel was set up during onboarding
-- **Support ticket**: if you don't have direct contact, raise a ticket via support.shipping@velocity.in mentioning "KAM request" in the subject — it will be routed to the right person
+- **Support ticket**: if you don't have direct contact, ask in Vector chat on your Velocity dashboard
 
-For urgent issues (account blocked, critical billing disputes, carrier SLA escalations), always raise a support ticket in addition to contacting your KAM so the issue is tracked.
+For urgent issues (account blocked, critical billing disputes, carrier SLA escalations), always raise a ticket from Vector chat on your Velocity dashboard in addition to contacting your KAM so the issue is tracked.
 
 ---
 
@@ -432,11 +432,11 @@ Declare the packed weight and dimensions to avoid extra charges. See Weight Disc
 
 | Payment Method | Expected Update |
 |----------------|----------------|
-| Online (Razorpay/Cashfree) | Instant — if not updated within 5 minutes, contact support |
+| Online (Razorpay/Cashfree) | Instant — if not updated within 5 minutes, ask in Vector chat on your Velocity dashboard |
 | NEFT/Bank Transfer | 1–2 business days — share your UTR number with support to expedite |
-| Credit Note | Instant — contact support if not reflecting |
+| Credit Note | Instant — ask in Vector chat on your Velocity dashboard if not reflecting |
 
-If payment is confirmed by your bank but not reflected after the above timeline, email support.shipping@velocity.in with: payment screenshot, amount, date, and UTR/transaction reference.
+If payment is confirmed by your bank but not reflected after the above timeline, ask in Vector chat on your Velocity dashboard with: payment screenshot, amount, date, and UTR/transaction reference.
 
 ---
 
@@ -445,7 +445,7 @@ If payment is confirmed by your bank but not reflected after the above timeline,
 **A:**
 1. Wait 30 minutes — most failed transactions are auto-refunded by the payment gateway
 2. Check your bank app for a pending refund
-3. If no refund after 3 business days, contact support with:
+3. If no refund after 3 business days, ask in Vector chat on your Velocity dashboard with:
    - Transaction ID (from the payment page or bank statement)
    - Amount and date
    - Bank account / UPI / card used
@@ -482,7 +482,7 @@ We'll coordinate with the payment gateway for resolution.
    - **Weight difference** — Carrier reported higher actual weight than booked
    - **RTO charge** — Applied 72 hours after an RTO event (may appear in a later invoice)
    - **VAS charges** — WhatsApp/AI call charges from automations
-4. If a charge still seems incorrect, contact support with the ledger entry reference
+4. If a charge still seems incorrect, ask in Vector chat on your Velocity dashboard with the ledger entry reference
 
 ---
 
@@ -518,8 +518,7 @@ We'll coordinate with the payment gateway for resolution.
 
 ## Need Help?
 
-- **Email:** support.shipping@velocity.in
-- **Live Chat:** Click the chat icon in your dashboard
+- **Vector chat:** Use Vector chat on your Velocity dashboard
 - **Account Manager:** For billing-specific queries
 
 We're here to help!

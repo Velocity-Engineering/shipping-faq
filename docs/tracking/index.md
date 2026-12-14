@@ -94,7 +94,7 @@ For more granular carrier scan events (hub scans, location updates between miles
 - If you manifest after the cut-off, pickup happens the next business day
 - Cut-off times vary by carrier (typically 12:00–14:00 for same-day pickup)
 
-If there is no pickup after **24 hours**, contact support with the AWB number.
+If there is no pickup after **24 hours**, ask in Vector chat on your Velocity dashboard with the AWB number.
 
 ---
 
@@ -118,7 +118,7 @@ If there is no pickup after **24 hours**, contact support with the AWB number.
 | **Out for Delivery** | With delivery agent today | Ensure someone can receive it |
 | **Delivered** | Successfully delivered ✓ | Order complete |
 | **Undelivered** | Delivery attempt failed | Check NDR Panel for reason + action |
-| **Delivery Exception** | Unusual issue during delivery | Contact support |
+| **Delivery Exception** | Unusual issue during delivery | Ask in Vector chat on your Velocity dashboard |
 
 ### Return / RTO Statuses
 
@@ -137,7 +137,7 @@ If there is no pickup after **24 hours**, contact support with the AWB number.
 | **Lost** | Carrier has lost the shipment | Raise a claim via support |
 | **Damaged** | Package reported damaged | Raise a claim via support |
 | **Cancelled** | Shipment cancelled before pickup | No charge if before pickup |
-| **On Hold** | Shipment paused | Contact support |
+| **On Hold** | Shipment paused | Ask in Vector chat on your Velocity dashboard |
 
 ---
 
@@ -164,24 +164,24 @@ If there is no pickup after **24 hours**, contact support with the AWB number.
 2. **Check the carrier's website** directly with the AWB number
 3. **Check the NDR Panel** — the shipment may have had a failed attempt not yet synced to Velocity
 4. Wait 24 hours — tracking updates can lag by a few hours
-5. Contact support if stuck >48 hours — always include the AWB number
+5. Ask in Vector chat on your Velocity dashboard if stuck >48 hours — always include the AWB number
 
 ---
 
 ### Q: Tracking shows "Picked Up" but the package hasn't been collected yet.
-**A:** Carriers sometimes scan pickups in batch or pre-update statuses. If the physical pickup genuinely hasn't happened after the expected window, contact support and we'll follow up with the carrier.
+**A:** Carriers sometimes scan pickups in batch or pre-update statuses. If the physical pickup genuinely hasn't happened after the expected window, ask in Vector chat on your Velocity dashboard and we'll follow up with the carrier.
 
 ---
 
 ### Q: Why is the tracking in Velocity different from what the carrier's website shows?
-**A:** Velocity syncs tracking updates from carriers periodically — there can be a lag of 15–60 minutes. If the discrepancy is more than a few hours, contact support with the AWB number.
+**A:** Velocity syncs tracking updates from carriers periodically — there can be a lag of 15–60 minutes. If the discrepancy is more than a few hours, ask in Vector chat on your Velocity dashboard with the AWB number.
 
 ---
 
 ### Q: A shipment has had no update for over 5 days. Could it be lost?
 **A:**
 1. First verify on the carrier's own website — hub processing can cause blackout periods
-2. If no update for >5 days, raise a support ticket — Velocity will initiate a trace with the carrier
+2. If no update for >5 days, raise a ticket from Vector chat on your Velocity dashboard — Velocity will initiate a trace with the carrier
 3. If the carrier confirms the shipment is lost, we'll help you file a claim
 
 ---
@@ -194,12 +194,12 @@ If there is no pickup after **24 hours**, contact support with the AWB number.
 2. Check **sync settings** — which order statuses trigger a sync?
 3. Confirm orders were placed **after** the integration was connected (retroactive sync may need a manual trigger)
 4. Re-authenticate the integration if it was recently disrupted
-5. Contact support if orders are still not syncing after checking the above
+5. Ask in Vector chat on your Velocity dashboard if orders are still not syncing after checking the above
 
 ---
 
 ### Q: Orders are syncing but with wrong details (address, amount, etc.)
-**A:** Velocity syncs exactly what the store sends. Check the order in your Shopify/WooCommerce admin first. If the store data is correct but Velocity shows wrong data, contact support with the Order ID.
+**A:** Velocity syncs exactly what the store sends. Check the order in your Shopify/WooCommerce admin first. If the store data is correct but Velocity shows wrong data, ask in Vector chat on your Velocity dashboard with the Order ID.
 
 ---
 
@@ -207,7 +207,7 @@ If there is no pickup after **24 hours**, contact support with the AWB number.
 **A:**
 1. Go to **Settings → Integrations → Shopify** and verify **"Push fulfillment status to Shopify"** is enabled
 2. Fulfillment updates are pushed when a shipment is manifested — check Shopify's activity log
-3. If the update isn't reflecting after 30 minutes, contact support
+3. If the update isn't reflecting after 30 minutes, ask in Vector chat on your Velocity dashboard
 
 ---
 
@@ -217,7 +217,7 @@ If there is no pickup after **24 hours**, contact support with the AWB number.
 - Hosting provider updated security settings
 - Plugin update required reconfiguration
 
-Go to **Settings → Integrations → WooCommerce** and re-authenticate. Contact support if the issue persists.
+Go to **Settings → Integrations → WooCommerce** and re-authenticate. Ask in Vector chat on your Velocity dashboard if the issue persists.
 
 ---
 
@@ -256,7 +256,7 @@ See [VAS FAQ](/vas) for setup details.
 **A:**
 - Carriers typically do 1–2 pickups per day — check the cut-off time for your carrier
 - If manifested after the carrier's daily cut-off, pickup happens the next business day
-- If no pickup after 24 hours, contact support with the AWB number
+- If no pickup after 24 hours, ask in Vector chat on your Velocity dashboard with the AWB number
 
 ---
 
@@ -288,7 +288,7 @@ See [VAS FAQ](/vas) for setup details.
 If the status has not changed to **Picked Up** after 2–3 hours:
 1. Confirm the carrier ran their daily pickup route to your location — check if other shipments from the same batch have updated
 2. Verify the AWB on the **carrier's own tracking website** — if it shows as picked up there, the update will sync to Velocity within the normal window
-3. If the carrier's site also shows "Ready for Pickup" after 3+ hours, the carrier may not have scanned the package at collection — contact support with the AWB number so we can follow up with the carrier
+3. If the carrier's site also shows "Ready for Pickup" after 3+ hours, the carrier may not have scanned the package at collection — ask in Vector chat on your Velocity dashboard with the AWB number so we can follow up with the carrier
 
 > **This is different from** the scenario where tracking shows "Picked Up" but the package hasn't physically moved — that is a carrier pre-scan issue. This question addresses the reverse.
 
@@ -309,7 +309,6 @@ If the status has not changed to **Picked Up** after 2–3 hours:
 
 ## Need Help?
 
-- **Email:** support.shipping@velocity.in
-- **Live Chat:** Click the chat icon in your dashboard
+- **Vector chat:** Use Vector chat on your Velocity dashboard
 
 Always include the **AWB number** or **Order ID** for faster resolution.

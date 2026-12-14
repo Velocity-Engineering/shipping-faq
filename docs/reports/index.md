@@ -534,7 +534,7 @@ This is useful when sharing reports with external partners or teams who shouldn'
 | Timeout | Reduce date range or add filters |
 | No data | Verify filters return results in UI first |
 | Concurrent limit | Wait for other reports to complete |
-| System error | Contact support with the report ID |
+| System error | Ask in Vector chat on your Velocity dashboard with the report ID |
 
 ---
 
@@ -604,8 +604,7 @@ For scheduled reports, check the **Scheduled Reports Download** section.
 ## Need More Help?
 
 If you couldn't find your answer here:
-- **Email:** support.shipping@velocity.in
-- **Chat:** Use the chat widget in your Velocity Shipping dashboard
+- **Vector chat:** Use Vector chat on your Velocity dashboard
 - **Account Manager:** Contact your dedicated account manager
 
 Our support team is happy to help!

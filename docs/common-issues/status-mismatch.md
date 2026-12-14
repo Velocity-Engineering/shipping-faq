@@ -48,7 +48,7 @@ Include:
 
 **A:** Status updates typically appear in Velocity within **15 minutes** of the carrier event. If the carrier's website shows an event that Velocity doesn't:
 - Wait up to 15–30 minutes for the sync to catch up
-- If Velocity still hasn't updated after that, contact support with the AWB number and the event visible on the carrier's website
+- If Velocity still hasn't updated after that, ask in Vector chat on your Velocity dashboard with the AWB number and the event visible on the carrier's website
 
 ---
 
@@ -60,7 +60,7 @@ Include:
 1. Go to **Settings → Integrations → Shopify**
 2. Verify that **"Push fulfillment status to Shopify"** is enabled
 3. Fulfillment status is pushed to Shopify when a shipment is manifested
-4. If the update hasn't arrived in Shopify after 30 minutes, contact support with the Order ID
+4. If the update hasn't arrived in Shopify after 30 minutes, ask in Vector chat on your Velocity dashboard with the Order ID
 
 ---
 
@@ -70,7 +70,7 @@ Include:
 1. Go to **Settings → Integrations → WooCommerce**
 2. Review the **status mapping configuration** — the mapping between Velocity statuses and WooCommerce statuses may be set differently than expected
 3. Re-authenticate the integration if it was recently disrupted
-4. Contact support with the Order ID if the mismatch persists
+4. Ask in Vector chat on your Velocity dashboard with the Order ID if the mismatch persists
 
 ---
 
@@ -92,7 +92,7 @@ Include:
 **A:**
 1. Check the **Tracking Timeline** in Order details — look for delivery date, time, and any agent notes
 2. Request **Proof of Delivery (POD)** via support — we'll obtain it from the carrier. POD typically includes delivery time, recipient name/signature, and sometimes a photo
-3. If the POD confirms delivery to the correct address and the customer still disputes it, a formal claim investigation may be needed — contact support to initiate this
+3. If the POD confirms delivery to the correct address and the customer still disputes it, a formal claim investigation may be needed — ask in Vector chat on your Velocity dashboard to initiate this
 
 ---
 
@@ -121,8 +121,7 @@ A shipment is delivered at 14:00. The carrier's system sends:
 
 ## Need Help?
 
-- **Email:** support.shipping@velocity.in
-- **Live Chat:** Click the chat icon in your Velocity Shipping dashboard
+- **Vector chat:** Use Vector chat on your Velocity dashboard
 
 When reporting a status mismatch, always include:
 - **AWB number**

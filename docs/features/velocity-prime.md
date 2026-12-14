@@ -88,18 +88,17 @@ This removes the daily "ship orders" step from your ops workflow.
 ## Troubleshooting
 
 ### Q: My dashboard doesn't show the Prime view even though I'm subscribed.
-**A:** Ensure you are logged into the correct account. If the issue persists, contact support — there may be a configuration delay after activation.
+**A:** Ensure you are logged into the correct account. If the issue persists, ask in Vector chat on your Velocity dashboard — there may be a configuration delay after activation.
 
 ### Q: Auto-Ship isn't manifesting my orders automatically.
 **A:**
 1. Verify that Auto-Ship is enabled in your account settings
 2. Check that the orders are in "New" status (not on hold or flagged)
 3. Confirm the orders are for Prime-eligible pincodes
-4. If orders have been waiting for more than 30 minutes, contact support with order IDs
+4. If orders have been waiting for more than 30 minutes, ask in Vector chat on your Velocity dashboard with order IDs
 
 ---
 
 ## Need Help?
 
-- **Email:** support.shipping@velocity.in
 - **Account Manager:** For Prime enrollment, SLA queries, and pincode coverage

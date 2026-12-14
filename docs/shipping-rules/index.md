@@ -358,8 +358,7 @@ For a step-by-step guide, see [Self-Diagnosing Carrier Selection Issues](/common
 
 ## Need Help?
 
-- **Email:** support.shipping@velocity.in
-- **Live Chat:** Click the chat icon in your dashboard
+- **Vector chat:** Use Vector chat on your Velocity dashboard
 - **Account Manager:** For Concierge mode or custom configurations
 
 We're here to help you optimize your shipping!

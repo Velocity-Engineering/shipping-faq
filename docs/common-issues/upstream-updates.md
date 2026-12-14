@@ -51,7 +51,7 @@ This setting can be enabled from the Shopify integration configuration page.
 1. Go to **Settings → Integrations → Shopify**
 2. Verify that **"Push fulfillment status to Shopify"** is enabled
 3. Fulfillment updates are pushed when a shipment is manifested
-4. If the update isn't reflecting after 30 minutes, contact support with the Order ID
+4. If the update isn't reflecting after 30 minutes, ask in Vector chat on your Velocity dashboard with the Order ID
 
 ---
 
@@ -96,5 +96,4 @@ Velocity's support team can assist if you need to coordinate from the Velocity s
 
 ## Need Help?
 
-- **Email:** support.shipping@velocity.in
-- **Live Chat:** Click the chat icon in your Velocity Shipping dashboard
+- **Vector chat:** Use Vector chat on your Velocity dashboard

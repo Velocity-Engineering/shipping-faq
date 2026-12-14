@@ -41,7 +41,7 @@ description: Why orders placed in your store may not appear in Velocity Shipping
 **A:**
 1. **Check your sync configuration** — Go to **Settings → Integrations → [Your Store]** and verify which order statuses trigger a sync
 2. **Re-authenticate** the integration if it was recently disrupted
-3. Contact support with the store Order ID if the order still doesn't appear — our team can trace what happened
+3. Ask in Vector chat on your Velocity dashboard with the store Order ID if the order still doesn't appear — our team can trace what happened
 
 ---
 
@@ -111,7 +111,7 @@ Changes to your sync configuration apply only to **new orders** from that point 
 1. Go to **Settings → Integrations → Shopify**
 2. Verify that **"Push fulfillment status to Shopify"** is enabled
 3. Fulfillment updates are pushed when a shipment is manifested — check Shopify for the order
-4. If the update isn't reflecting after 30 minutes, contact support with the Order ID
+4. If the update isn't reflecting after 30 minutes, ask in Vector chat on your Velocity dashboard with the Order ID
 
 ---
 
@@ -131,7 +131,7 @@ Changes to your sync configuration apply only to **new orders** from that point 
 
 ### Q: Orders are syncing but with wrong details (address, amount, etc.).
 
-**A:** Velocity syncs exactly what the store sends. First check the order in your WooCommerce admin. If the store data is correct but Velocity shows wrong data, contact support with the Order ID.
+**A:** Velocity syncs exactly what the store sends. First check the order in your WooCommerce admin. If the store data is correct but Velocity shows wrong data, ask in Vector chat on your Velocity dashboard with the Order ID.
 
 ---
 
@@ -151,7 +151,6 @@ Changes to your sync configuration apply only to **new orders** from that point 
 
 ## Need Help?
 
-- **Email:** support.shipping@velocity.in
-- **Live Chat:** Click the chat icon in your Velocity Shipping dashboard
+- **Vector chat:** Use Vector chat on your Velocity dashboard
 
 Always include your **store Order ID** and the **store name** for faster resolution.
