@@ -143,7 +143,7 @@ The reset link expires in 24 hours — repeat the process if expired.
 1. Immediately **revoke** the compromised key in Settings → API
 2. Generate a new key
 3. Update all systems using the old key
-4. Contact support if you suspect unauthorized usage
+4. Ask in Vector chat on your Velocity dashboard if you suspect unauthorized usage
 
 ---
 
@@ -218,7 +218,7 @@ The field is also accepted as an input parameter if you want to pass through a p
 
 | Cause | How to Resolve |
 |-------|---------------|
-| Account was never fully activated post-KYC | Contact support — ops team activates accounts after KYC verification |
+| Account was never fully activated post-KYC | Ask in Vector chat on your Velocity dashboard — ops team activates accounts after KYC verification |
 | Account was deactivated due to prolonged inactivity | Email support.shipping@velocity.in to request reactivation |
 | Account was suspended due to a billing/compliance issue | Check for any outstanding invoices or compliance flags; contact your KAM |
 | Sub-user was deactivated by an admin | Ask your account admin to reactivate you in Settings → Users |
@@ -249,5 +249,5 @@ The field is also accepted as an input parameter if you want to pass through a p
 ## Need Help?
 
 - **Email:** support.shipping@velocity.in
-- **Live Chat:** Click the chat icon in your dashboard
+- **Vector chat:** Use Vector chat on your Velocity dashboard
 - **Account Manager:** For user management and access configuration help

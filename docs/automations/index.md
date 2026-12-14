@@ -195,7 +195,7 @@ For the exact IVR configuration available on your account, check the **Automatio
 1. Verify the phone number is correct and has WhatsApp
 2. Check the WhatsApp status in the automation details
 3. If status shows "Failed", the customer may have blocked business messages
-4. Contact support if the issue persists
+4. Ask in Vector chat on your Velocity dashboard if the issue persists
 
 #### Q: The AI call says "Not Contactable". What does this mean?
 **A:** "Not Contactable" means the AI could not reach the customer after all retry attempts. This could be because:
@@ -235,4 +235,4 @@ For the exact IVR configuration available on your account, check the **Automatio
 
 If you couldn't find your answer here:
 - **Email:** support.shipping@velocity.in
-- **Chat:** Use the chat widget in your Velocity Shipping dashboard
+- **Vector chat:** Use Vector chat on your Velocity dashboard

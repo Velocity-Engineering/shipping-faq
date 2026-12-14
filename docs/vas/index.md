@@ -288,7 +288,7 @@ Check these in order:
 WhatsApp tracking messages are sent once at the moment a shipment milestone is reached. If a message was missed (e.g. because your wallet was empty at that point), it cannot be re-sent for that order. Recharging your wallet will ensure future shipments receive messages correctly.
 :::
 
-If all three checks pass and customers still aren't receiving messages, contact support with the affected order IDs so we can investigate further.
+If all three checks pass and customers still aren't receiving messages, ask in Vector chat on your Velocity dashboard with the affected order IDs so we can investigate further.
 
 ---
 
@@ -306,7 +306,7 @@ If all three checks pass and customers still aren't receiving messages, contact 
 - Check your pulse setting in VAS configuration
 
 ### Q: My balance was deducted but service didn't work?
-**A:** Contact support with:
+**A:** Ask in Vector chat on your Velocity dashboard with:
 - Order/Shipment ID
 - Service type
 - Timestamp
@@ -338,7 +338,7 @@ Our team will investigate and refund if service failed.
 
 ### Q: Why am I being charged for automations on orders I later cancelled?
 
-**A:** The charge is locked in when the automation **triggers** (at order creation or NDR event), not when the call/message is actually sent. If an order was cancelled after the automation triggered but before execution, the trigger cost may still apply. Contact support with the Order ID if you believe a charge is incorrect.
+**A:** The charge is locked in when the automation **triggers** (at order creation or NDR event), not when the call/message is actually sent. If an order was cancelled after the automation triggered but before execution, the trigger cost may still apply. Ask in Vector chat on your Velocity dashboard with the Order ID if you believe a charge is incorrect.
 
 ---
 
@@ -372,7 +372,7 @@ Our team will investigate and refund if service failed.
 
 If you couldn't find your answer here:
 - **Email:** support.shipping@velocity.in
-- **Chat:** Use the chat widget in your Velocity Shipping dashboard
+- **Vector chat:** Use Vector chat on your Velocity dashboard
 - **Account Manager:** Contact your dedicated account manager for VAS configuration
 
 **Related FAQs:**

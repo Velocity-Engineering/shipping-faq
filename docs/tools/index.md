@@ -19,7 +19,7 @@ This section covers the various tools available in Velocity Shipping to help you
 ## Need Help?
 
 - **Email:** support.shipping@velocity.in
-- **Live Chat:** Click the chat icon in your dashboard
+- **Vector chat:** Use Vector chat on your Velocity dashboard
 - **Account Manager:** For advanced configurations
 
 We're here to help you optimize your shipping!

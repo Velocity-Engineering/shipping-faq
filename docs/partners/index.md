@@ -267,7 +267,7 @@ However, these changes may not sync back to the partner system automatically.
 2. **Verify payload** - Make sure all required fields are provided
 3. **Check serviceability** - Confirm the pincode is serviceable
 4. **Review error messages** - API responses include detailed error information
-5. **Contact support** - Reach out if issues persist
+5. **Ask in Vector chat on your Velocity dashboard** - Reach out if issues persist
 
 ### Q: What are the rate limits for partner APIs?
 **A:** Contact your account manager for specific rate limit details based on your plan.
@@ -294,7 +294,7 @@ However, these changes may not sync back to the partner system automatically.
 
 If you couldn't find your answer here:
 - **Email:** support.shipping@velocity.in
-- **Chat:** Use the chat widget in your Velocity Shipping dashboard
+- **Vector chat:** Use Vector chat on your Velocity dashboard
 - **Partner Support:** Contact your OMS/WMS partner for integration-specific issues
 
 Our support team is happy to help!

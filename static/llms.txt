@@ -3,12 +3,15 @@
 
 ## Common Issues
 - [Common Issues](https://shipping-faq.vercel.app/shipping-faq/common-issues/): Index of the most frequently reported problems on Velocity Shipping
+- [Support & Tickets](https://shipping-faq.vercel.app/shipping-faq/common-issues/support-and-tickets): How to reach Velocity support, raise a ticket from Vector chat, and expected resolution times
 - [Order Not Showing](https://shipping-faq.vercel.app/shipping-faq/common-issues/order-not-showing): Why orders placed in a store may not appear in Velocity, and how to fix sync issues
 - [Courier Not Visible](https://shipping-faq.vercel.app/shipping-faq/common-issues/courier-not-visible): Why no courier options appear when creating a shipment, and how to resolve carrier visibility issues
-- [Upstream Updates](https://shipping-faq.vercel.app/shipping-faq/common-issues/upstream-updates): Why tracking updates from carriers may be delayed and what to do when updates are stuck
-- [Invoicing / Payment / COD Remittance](https://shipping-faq.vercel.app/shipping-faq/common-issues/invoicing-payment-cod): Common issues with invoices, wallet payments not reflecting, and COD settlements
 - [Shipping Errors](https://shipping-faq.vercel.app/shipping-faq/common-issues/shipping-errors): Error messages during shipment creation, carrier eligibility status, and self-diagnosis guide for why a carrier wasn't selected
 - [Status Mismatch](https://shipping-faq.vercel.app/shipping-faq/common-issues/status-mismatch): Why the shipment status in Velocity may differ from the carrier's website, your store, or your customer's view
+- [Upstream Updates](https://shipping-faq.vercel.app/shipping-faq/common-issues/upstream-updates): Why tracking updates from carriers may be delayed and what to do when updates are stuck
+- [Invoicing / Payment / COD Remittance](https://shipping-faq.vercel.app/shipping-faq/common-issues/invoicing-payment-cod): Common issues with invoices, wallet payments not reflecting, and COD settlements
+- [Pickup Not Happening](https://shipping-faq.vercel.app/shipping-faq/common-issues/pickup-issues): Why a pickup was missed, what Velocity does about it, and how to avoid missed pickups
+- [Delivery Delays & Failed Deliveries](https://shipping-faq.vercel.app/shipping-faq/common-issues/delivery-issues): What happens when a delivery is delayed or fails, how reattempts work, and how to handle a fake delivery attempt
 
 ## Automations
 - [Automations Overview](https://shipping-faq.vercel.app/shipping-faq/automations/): Introduction to Velocity's automation features for post-order workflows
@@ -29,6 +32,8 @@
 - [Returns & QC](https://shipping-faq.vercel.app/shipping-faq/features/returns-and-qc): Managing reverse shipments, quality checks, and return workflows
 - [Branded Tracking Page](https://shipping-faq.vercel.app/shipping-faq/features/branded-tracking-page): Set up and customize a branded customer-facing tracking page with your logo, social links, support info, and promotional banners
 - [Post-Delivery Disputes](https://shipping-faq.vercel.app/shipping-faq/features/post-delivery-disputes): How to raise, track, and resolve post-delivery shipment disputes for damaged, missing, wrong, or undelivered items — including dispute types, evidence requirements, statuses, and resolution timelines
+- [Lost & Damaged Shipments](https://shipping-faq.vercel.app/shipping-faq/features/lost-and-damaged-shipments): Liability limits, insurance, and how to claim for lost or damaged shipments
+- [Packaging & Prohibited Items](https://shipping-faq.vercel.app/shipping-faq/features/packaging-and-prohibited-items): Packaging guidelines, what to keep as proof, and items you cannot ship
 
 ## Store Integrations
 - [Shopify](https://shipping-faq.vercel.app/shipping-faq/integrations/shopify): Connecting and managing Shopify stores with Velocity Shipping for automatic order sync

@@ -320,6 +320,6 @@ Order Confirmation Automation helps you verify orders and customer details **bef
 
 If you couldn't find your answer here:
 - **Email:** support.shipping@velocity.in
-- **Chat:** Use the chat widget in your Velocity Shipping dashboard
+- **Vector chat:** Use Vector chat on your Velocity dashboard
 
 [Back to Automations Overview](./)

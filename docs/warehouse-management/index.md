@@ -65,7 +65,7 @@ description: Add and manage warehouses, configure pickup and RTO addresses, and 
 ---
 
 ### Q: How do I deactivate a warehouse?
-**A:** Warehouses with active shipments cannot be deleted. Go to **Settings → Warehouses**, click on the warehouse, and select **Deactivate**. Contact support for permanent removal.
+**A:** Warehouses with active shipments cannot be deleted. Go to **Settings → Warehouses**, click on the warehouse, and select **Deactivate**. Ask in Vector chat on your Velocity dashboard for permanent removal.
 
 ---
 
@@ -90,7 +90,7 @@ description: Add and manage warehouses, configure pickup and RTO addresses, and 
 ---
 
 ### Q: Shipments are failing with "Warehouse not registered" error.
-**A:** Carrier activation is pending or failed. Contact support with your warehouse name and the carrier name — Velocity handles all carrier activation. **You do not need to contact the carrier directly.**
+**A:** Carrier activation is pending or failed. Ask in Vector chat on your Velocity dashboard with your warehouse name and the carrier name — Velocity handles all carrier activation. **You do not need to contact the carrier directly.**
 
 ---
 
@@ -148,7 +148,7 @@ description: Add and manage warehouses, configure pickup and RTO addresses, and 
 
 ### Q: A carrier isn't picking up from my new warehouse.
 **A:** Likely causes:
-1. **Activation pending** — Wait 48 hours, then contact support if still unresolved
+1. **Activation pending** — Wait 48 hours, then ask in Vector chat on your Velocity dashboard if still unresolved
 2. **Pincode not serviceable** — Check carrier serviceability for your warehouse pincode in Tools → Serviceability
 3. **Minimum quantity** — Some carriers require a minimum number of shipments per pickup run
 
@@ -167,12 +167,12 @@ description: Add and manage warehouses, configure pickup and RTO addresses, and 
 **A:**
 1. Check the RTO address on the shipment (Order details → Shipment details)
 2. Check your Default RTO warehouse in Settings → Warehouses
-3. If the shipment is already in transit, contact support — some carriers allow RTO address updates before the return is delivered
+3. If the shipment is already in transit, ask in Vector chat on your Velocity dashboard — some carriers allow RTO address updates before the return is delivered
 
 ---
 
 ### Q: I see "Client-Warehouse is not active" error when creating shipments.
-**A:** The warehouse-carrier combination is inactive. Contact support with your warehouse name and the carrier name. Velocity will reactivate it. **Do not contact the carrier directly.**
+**A:** The warehouse-carrier combination is inactive. Ask in Vector chat on your Velocity dashboard with your warehouse name and the carrier name. Velocity will reactivate it. **Do not contact the carrier directly.**
 
 ---
 
@@ -184,7 +184,7 @@ description: Add and manage warehouses, configure pickup and RTO addresses, and 
 | Update warehouse details | Create a new warehouse | Details cannot be edited after creation |
 | Set default pickup | Settings → Warehouses → Edit | Applies to new shipments |
 | Set RTO address | Settings → Warehouses | Not all carriers support this |
-| Fix "warehouse not registered" | Contact support | Velocity handles carrier activation |
+| Fix "warehouse not registered" | Ask in Vector chat on your Velocity dashboard | Velocity handles carrier activation |
 | Deactivate warehouse | Settings → Warehouses | Cannot delete if active shipments exist |
 
 ---
@@ -192,7 +192,7 @@ description: Add and manage warehouses, configure pickup and RTO addresses, and 
 ## Need Help?
 
 - **Email:** support.shipping@velocity.in
-- **Live Chat:** Click the chat icon in your dashboard
+- **Vector chat:** Use Vector chat on your Velocity dashboard
 - **Account Manager:** For multi-warehouse configurations
 
 Include your **warehouse name** and **carrier name** in all warehouse-related support queries.

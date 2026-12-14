@@ -109,6 +109,6 @@ If you see this frequently for a specific carrier, contact support.shipping@velo
 ## Need Help?
 
 - **Email:** support.shipping@velocity.in
-- **Chat:** Use the chat widget in your Velocity Shipping dashboard
+- **Vector chat:** Use Vector chat on your Velocity dashboard
 
 Always include the **AWB number** when reporting reason mapping issues — it helps our team look up the raw carrier event.

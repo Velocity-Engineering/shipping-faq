@@ -20,11 +20,14 @@ This section covers the issues our support team hears about most often. Use the 
 | Invoice seems wrong, COD not remitted, payment not reflected | [Invoicing / Payment / COD Remittance](./invoicing-payment-cod) |
 | Shipment creation failed with a carrier error | [Shipping Errors](./shipping-errors) |
 | Status in Velocity differs from what the carrier shows | [Status Mismatch](./status-mismatch) |
+| I need to raise a ticket or contact support | [Support & Tickets](./support-and-tickets) |
+| Carrier isn't picking up my shipments | [Pickup Issues](./pickup-issues) |
+| Delivery failed or shipment shows delivered but customer disagrees | [Delivery Issues](./delivery-issues) · [Post-Delivery Disputes](../features/post-delivery-disputes) |
 
 ---
 
 ## Still Need Help?
 
 - **Email:** support.shipping@velocity.in
-- **Live Chat:** Click the chat icon in your Velocity Shipping dashboard
+- **Vector chat:** Use Vector chat on your Velocity dashboard
 - **Account Manager:** For account-specific or billing queries

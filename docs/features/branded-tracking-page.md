@@ -223,7 +223,7 @@ Note: upload URLs expire after **10 minutes**. If an upload times out, refresh t
 ## Need Help?
 
 - **Email:** support.shipping@velocity.in
-- **Chat:** Use the chat widget in your Velocity Shipping dashboard
+- **Vector chat:** Use Vector chat on your Velocity dashboard
 - **Account Manager:** Contact your KAM to enable or configure the branded tracking page
 
 **Related:**

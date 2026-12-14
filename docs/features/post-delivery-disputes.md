@@ -18,6 +18,9 @@ description: How to raise, track, and resolve post-delivery shipment disputes fo
 5. [Dispute Statuses Explained](#5-dispute-statuses-explained)
 6. [Resolution & Timelines](#6-resolution--timelines)
 7. [Common Questions](#7-common-questions)
+8. [POD Requests and Disputes](#8-pod-requests-and-disputes)
+9. [Delivered but Not Received](#9-delivered-but-not-received)
+10. [OTP-Verified Deliveries](#10-otp-verified-deliveries)
 
 ---
 
@@ -145,6 +148,7 @@ Once submitted, the dispute appears in the **Disputes** section and Velocity's t
 |---|---|
 | Resolved directly by Velocity | 3–7 business days |
 | Escalated to carrier for investigation | 7–21 business days (depends on carrier SLA) |
+| POD dispute | 10 days |
 
 Velocity will update the dispute status as it progresses, so check the **Disputes** section for the latest state.
 
@@ -172,12 +176,15 @@ Contact your account manager for details specific to your account and carrier ag
 **A:**
 1. Check the tracking timeline in the shipment detail — carriers often include GPS coordinates or delivery photos
 2. Ask your customer to check with neighbours or the building reception
-3. If the package is still not located after 24–48 hours, raise an **MDND dispute** with the customer's written confirmation as supporting evidence
+3. If the package is still not located after 24–48 hours, raise an **MDND dispute** within 48 hours of the delivered date — either:
+   - Via **Shipments → open the shipment → Raise Dispute** (select type **MDND**), or
+   - Via a ticket from Vector chat on your Velocity dashboard
+4. Provide the customer's written confirmation (screenshot or message) that they did not receive it
 
 ---
 
 ### Q: Can I raise a dispute on an RTO (Return to Origin) shipment?
-**A:** Post-delivery disputes are intended for **forward shipments** where the end customer received (or should have received) the package. For issues with RTO shipments (e.g., item damaged or lost during the return leg), contact Velocity support directly.
+**A:** Post-delivery disputes are intended for **forward shipments** where the end customer received (or should have received) the package. For issues with RTO shipments (e.g., item damaged or lost during the return leg), see the [Returns & QC](/features/returns-and-qc) guide.
 
 ---
 
@@ -196,10 +203,58 @@ Support can escalate the case for a second review if warranted.
 
 ---
 
+---
+
+## 8. POD Requests and Disputes
+
+### Q: How do POD requests and disputes work?
+
+**A:** Raise a POD dispute, for a forward shipment or an RTO, within 48 hours. This applies to every courier.
+
+Digital POD is available from Delhivery and Bluedart.
+
+Couriers take 7 to 10 days to respond to a POD request for most couriers. Bluedart: forward POD 21 days, RTO POD 14 days.
+
+If the courier cannot share the POD, Velocity raises a formal dispute with the courier and follows up within that window.
+
+POD disputes are resolved within 10 days.
+
+---
+
+## 9. Delivered but Not Received
+
+### Q: My shipment shows "Delivered" but the customer says they did not receive it. What do I do?
+
+**A:** First ask the customer to check with family or neighbours who may have accepted the parcel.
+
+Raise an **MDND dispute** within 48 hours of the delivered date — either:
+- Via **Shipments → open the shipment → Raise Dispute** (select type **MDND**), or
+- Via a ticket from Vector chat on your Velocity dashboard
+
+Share the customer's confirmation that they did not receive it (a screenshot or message) within 24 hours of Velocity asking for it.
+
+Velocity requests the POD (photo, signature, GPS location) from the courier and raises a formal dispute. You get a first update within 48 to 72 hours, and the dispute is resolved within 10 days.
+
+Digital POD is available from Delhivery and Bluedart.
+
+OTP-verified deliveries, and cases where proof is not shared, are generally not eligible.
+
+Late disputes are still sent to the courier, but the courier's decision is final.
+
+---
+
+## 10. OTP-Verified Deliveries
+
+### Q: What if the delivery was OTP-verified?
+
+**A:** If a delivery was OTP-verified, couriers generally don't accept a "delivered but not received" dispute. This applies to Xpressbees and Bluedart, and to Ekart for prepaid shipments.
+
+---
+
 ## Need Help?
 
 - **Email:** support.shipping@velocity.in
-- **Live Chat:** Click the chat icon in your dashboard
+- **Vector chat:** Use Vector chat on your Velocity dashboard
 - **Account Manager:** For resolution escalations or bulk dispute assistance
 
 Always include the **AWB number** and **dispute ID** when contacting support about a dispute.

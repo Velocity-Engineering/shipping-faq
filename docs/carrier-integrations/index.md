@@ -314,7 +314,7 @@ Contact your account manager to set up BYOC integration.
 - Most carriers push updates in real-time
 - Some carriers have delays (15-30 mins)
 - Check carrier's system status if delays persist
-- Contact support if tracking is stuck for >24 hours
+- Ask in Vector chat on your Velocity dashboard if tracking is stuck for >24 hours
 
 ---
 
@@ -351,7 +351,7 @@ Contact your account manager to set up BYOC integration.
 ## Need Help?
 
 - **Email:** support.shipping@velocity.in
-- **Live Chat:** Click the chat icon in your dashboard
+- **Vector chat:** Use Vector chat on your Velocity dashboard
 - **Account Manager:** For carrier-specific configurations
 
 We're here to help you choose the right carriers!
