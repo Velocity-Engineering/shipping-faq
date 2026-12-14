@@ -204,5 +204,6 @@ For full status reference, see [Tracking & Order Status](/tracking).
 
 ## Need Help?
 
+- **Email:** support.shipping@velocity.in
 - **Vector chat:** Use Vector chat on your Velocity dashboard
 - **Account Manager:** For onboarding and account setup help

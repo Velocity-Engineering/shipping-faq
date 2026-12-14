@@ -151,6 +151,7 @@ Changes to your sync configuration apply only to **new orders** from that point 
 
 ## Need Help?
 
+- **Email:** support.shipping@velocity.in
 - **Vector chat:** Use Vector chat on your Velocity dashboard
 
 Always include your **store Order ID** and the **store name** for faster resolution.

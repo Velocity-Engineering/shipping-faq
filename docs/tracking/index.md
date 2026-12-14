@@ -309,6 +309,7 @@ If the status has not changed to **Picked Up** after 2–3 hours:
 
 ## Need Help?
 
+- **Email:** support.shipping@velocity.in
 - **Vector chat:** Use Vector chat on your Velocity dashboard
 
 Always include the **AWB number** or **Order ID** for faster resolution.

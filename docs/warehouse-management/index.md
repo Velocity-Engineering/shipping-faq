@@ -191,6 +191,7 @@ description: Add and manage warehouses, configure pickup and RTO addresses, and 
 
 ## Need Help?
 
+- **Email:** support.shipping@velocity.in
 - **Vector chat:** Use Vector chat on your Velocity dashboard
 - **Account Manager:** For multi-warehouse configurations
 

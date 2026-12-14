@@ -93,7 +93,7 @@ If you believe a charge was applied incorrectly, ask in Vector chat on your Velo
 | NEFT / Bank Transfer | 1–2 business days — share your UTR number with support to expedite |
 | Credit Note | Instant — ask in Vector chat on your Velocity dashboard if not reflecting |
 
-If payment is confirmed by your bank but not reflected after the above timeline, ask in Vector chat on your Velocity dashboard with: payment screenshot, amount, date, and UTR/transaction reference.
+If payment is confirmed by your bank but not reflected after the above timeline, email support.shipping@velocity.in with: payment screenshot, amount, date, and UTR/transaction reference.
 
 ---
 
@@ -236,6 +236,7 @@ COD, credit note and ledger queries are resolved within 4 days.
 
 ## Need Help?
 
+- **Email:** support.shipping@velocity.in
 - **Vector chat:** Use Vector chat on your Velocity dashboard
 - **Account Manager:** For billing-specific queries and credit limit requests
 

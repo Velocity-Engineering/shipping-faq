@@ -604,6 +604,7 @@ For scheduled reports, check the **Scheduled Reports Download** section.
 ## Need More Help?
 
 If you couldn't find your answer here:
+- **Email:** support.shipping@velocity.in
 - **Vector chat:** Use Vector chat on your Velocity dashboard
 - **Account Manager:** Contact your dedicated account manager
 

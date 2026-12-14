@@ -317,4 +317,5 @@ Yes! All users can download shipping labels, including child accounts without bu
 ## Need Help?
 
 If you couldn't find your answer here:
+- **Email**: support.shipping@velocity.in
 - **Vector chat:** Use Vector chat on your Velocity dashboard

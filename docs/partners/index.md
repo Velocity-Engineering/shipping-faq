@@ -293,6 +293,7 @@ However, these changes may not sync back to the partner system automatically.
 ## Need More Help?
 
 If you couldn't find your answer here:
+- **Email:** support.shipping@velocity.in
 - **Vector chat:** Use Vector chat on your Velocity dashboard
 - **Partner Support:** Contact your OMS/WMS partner for integration-specific issues
 

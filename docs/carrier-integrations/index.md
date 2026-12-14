@@ -350,6 +350,7 @@ Contact your account manager to set up BYOC integration.
 
 ## Need Help?
 
+- **Email:** support.shipping@velocity.in
 - **Vector chat:** Use Vector chat on your Velocity dashboard
 - **Account Manager:** For carrier-specific configurations
 

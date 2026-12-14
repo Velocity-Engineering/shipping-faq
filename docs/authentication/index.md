@@ -50,17 +50,17 @@ The reset link expires in 24 hours — repeat the process if expired.
 2. Ensure you're using the email address registered with Velocity
 3. Wait 5 minutes — emails can be delayed
 4. Try the "Forgot Password" flow again
-5. If still not received, ask in Vector chat on your Velocity dashboard with your registered email
+5. If still not received, email support.shipping@velocity.in with your registered email
 
 ---
 
 ### Q: My account is locked. How do I unlock it?
-**A:** Accounts may lock after multiple failed login attempts. Either wait 15–30 minutes and retry, or contact  for an immediate unlock.
+**A:** Accounts may lock after multiple failed login attempts. Either wait 15–30 minutes and retry, or contact support.shipping@velocity.in for an immediate unlock.
 
 ---
 
 ### Q: Can I change my registered email address?
-**A:** Contact  with your current and desired new email address.
+**A:** Contact support.shipping@velocity.in with your current and desired new email address.
 
 ---
 
@@ -156,7 +156,7 @@ The reset link expires in 24 hours — repeat the process if expired.
 
 **A:** API access is not enabled by default for all accounts. To request it:
 
-1. ask in Vector chat on your Velocity dashboard with the subject line "API Access Request"
+1. Email support.shipping@velocity.in with the subject line "API Access Request"
 2. Include your account email and a brief description of what you plan to integrate (your OMS, custom automation, etc.)
 3. The team will review and enable API access on your account, typically within 1 business day
 4. Once enabled, go to **Settings → API** to generate your key
@@ -203,7 +203,7 @@ The field is also accepted as an input parameter if you want to pass through a p
 **A:** Possible causes:
 - Your account is under a reseller/parent structure — contact your KAM
 - Account temporarily restricted due to overdue payments
-- Contact  for assistance
+- Contact support.shipping@velocity.in for assistance
 
 ---
 
@@ -219,12 +219,12 @@ The field is also accepted as an input parameter if you want to pass through a p
 | Cause | How to Resolve |
 |-------|---------------|
 | Account was never fully activated post-KYC | Ask in Vector chat on your Velocity dashboard — ops team activates accounts after KYC verification |
-| Account was deactivated due to prolonged inactivity | ask in Vector chat on your Velocity dashboard to request reactivation |
+| Account was deactivated due to prolonged inactivity | Email support.shipping@velocity.in to request reactivation |
 | Account was suspended due to a billing/compliance issue | Check for any outstanding invoices or compliance flags; contact your KAM |
 | Sub-user was deactivated by an admin | Ask your account admin to reactivate you in Settings → Users |
 
 **To reactivate:**
-1. ask in Vector chat on your Velocity dashboard with your account email and a description of the "inactive" error you are seeing
+1. Email support.shipping@velocity.in with your account email and a description of the "inactive" error you are seeing
 2. If your account was deactivated for billing reasons, clear any outstanding dues first
 3. The ops team will reactivate your account once the cause is resolved
 
@@ -248,5 +248,6 @@ The field is also accepted as an input parameter if you want to pass through a p
 
 ## Need Help?
 
+- **Email:** support.shipping@velocity.in
 - **Vector chat:** Use Vector chat on your Velocity dashboard
 - **Account Manager:** For user management and access configuration help

@@ -121,6 +121,7 @@ A shipment is delivered at 14:00. The carrier's system sends:
 
 ## Need Help?
 
+- **Email:** support.shipping@velocity.in
 - **Vector chat:** Use Vector chat on your Velocity dashboard
 
 When reporting a status mismatch, always include:

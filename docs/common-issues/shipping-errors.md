@@ -135,7 +135,7 @@ These errors occur when the carrier cannot service a particular pincode or route
 
 | Error on Velocity | Meaning |
 |---|---|
-| `Warehouse not activated. Please ask in Vector chat on your Velocity dashboard team to get your warehouse activated` | No shipping route is configured between your origin and destination; warehouse setup is incomplete with this carrier |
+| `Warehouse not activated. Please contact support team to get your warehouse activated` | No shipping route is configured between your origin and destination; warehouse setup is incomplete with this carrier |
 
 **How to Fix:**
 - **Raise a ticket from Vector chat on your Velocity dashboard** — Velocity will activate the warehouse configuration with the carrier
@@ -565,7 +565,7 @@ Ask in Vector chat on your Velocity dashboard with:
 | Courier API unavailable | Wait 5 mins and retry |
 | Wrong carrier assigned | Check Manifest Attempts tab for errors from preferred carrier |
 | Carrier not assigning despite rules | Carrier may have an operational block — raise a ticket from Vector chat on your Velocity dashboard |
-| Warehouse/AWB errors | Raise support ticket - Velocity will fix |
+| Warehouse/AWB errors | Raise a ticket from Vector chat on your Velocity dashboard - Velocity will fix |
 
 ### When to Contact Support
 
@@ -588,6 +588,7 @@ Ask in Vector chat on your Velocity dashboard if:
 ## Need More Help?
 
 If you couldn't find your answer here:
+- **Email:** support.shipping@velocity.in
 - **Vector chat:** Use Vector chat on your Velocity dashboard
 - **Account Manager:** Contact your dedicated account manager
 

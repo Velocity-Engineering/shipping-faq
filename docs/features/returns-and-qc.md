@@ -285,6 +285,7 @@ Courier closure time: 7 to 10 days.
 
 ## Need Help?
 
+- **Email:** support.shipping@velocity.in
 - **Vector chat:** Use Vector chat on your Velocity dashboard
 - **Account Manager:** To enable QC on returns or configure reverse logistics
 

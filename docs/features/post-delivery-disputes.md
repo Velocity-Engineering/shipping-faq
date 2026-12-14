@@ -189,7 +189,7 @@ Contact your account manager for details specific to your account and carrier ag
 ---
 
 ### Q: The dispute was rejected but I believe it is valid. What can I do?
-**A:** Contact your account manager or ask in Vector chat on your Velocity dashboard with:
+**A:** Contact your account manager or email support.shipping@velocity.in with:
 - The shipment AWB number
 - The dispute ID
 - Any additional evidence or context you would like reviewed
@@ -253,6 +253,7 @@ Late disputes are still sent to the courier, but the courier's decision is final
 
 ## Need Help?
 
+- **Email:** support.shipping@velocity.in
 - **Vector chat:** Use Vector chat on your Velocity dashboard
 - **Account Manager:** For resolution escalations or bulk dispute assistance
 

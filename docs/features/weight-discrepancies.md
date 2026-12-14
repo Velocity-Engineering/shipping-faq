@@ -456,4 +456,5 @@ Weight dispute tickets are resolved within 4 days.
 ## Need Help?
 
 If you couldn't find your answer here:
+- **Email**: support.shipping@velocity.in
 - **Vector chat:** Use Vector chat on your Velocity dashboard

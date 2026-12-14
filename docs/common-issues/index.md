@@ -22,11 +22,12 @@ This section covers the issues our support team hears about most often. Use the 
 | Status in Velocity differs from what the carrier shows | [Status Mismatch](./status-mismatch) |
 | I need to raise a ticket or contact support | [Support & Tickets](./support-and-tickets) |
 | Carrier isn't picking up my shipments | [Pickup Issues](./pickup-issues) |
-| Delivery failed or shipment shows delivered but customer disagrees | [Delivery Issues](./delivery-issues) |
+| Delivery failed or shipment shows delivered but customer disagrees | [Delivery Issues](./delivery-issues) · [Post-Delivery Disputes](../features/post-delivery-disputes) |
 
 ---
 
 ## Still Need Help?
 
+- **Email:** support.shipping@velocity.in
 - **Vector chat:** Use Vector chat on your Velocity dashboard
 - **Account Manager:** For account-specific or billing queries

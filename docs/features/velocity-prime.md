@@ -101,4 +101,5 @@ This removes the daily "ship orders" step from your ops workflow.
 
 ## Need Help?
 
+- **Email:** support.shipping@velocity.in
 - **Account Manager:** For Prime enrollment, SLA queries, and pincode coverage

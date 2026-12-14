@@ -568,4 +568,5 @@ These settings control what status is set in WooCommerce when shipment status ch
 ## Need More Help?
 
 If you couldn't find your answer here:
+- **Email:** support.shipping@velocity.in
 - **Vector chat:** Use Vector chat on your Velocity dashboard
