@@ -400,6 +400,61 @@ No, once a discrepancy is auto-accepted, the decision is final and cannot be dis
 
 ---
 
+## Declared, volumetric and chargeable weight
+
+Declared weight: the weight you enter when creating the order, measured on a scale for the packed parcel.
+
+Volumetric weight: calculated from the parcel's dimensions. Volumetric weight (kg) = (Length × Breadth × Height in cm) ÷ 5000. Example: a 30 × 20 × 15 cm parcel has a volumetric weight of 9000 ÷ 5000 = 1.8 kg.
+
+Chargeable weight: the weight the courier bills you for, which is the higher of the declared weight and the volumetric weight. Example: declared 0.5 kg, volumetric 1.8 kg, so you are charged for 1.8 kg.
+
+The divisor 5000 is standard across most Indian couriers.
+
+A lower volumetric figure does not reduce your charge. If you declare 2 kg and the volumetric weight is 0.3 kg, you are charged for 2 kg.
+
+Overstating the declared weight costs you more. Understating it leads to discrepancy charges when the courier raises a weight dispute.
+
+Weigh and measure every parcel and declare the actual weight. For light but bulky items such as pillows, clothes, or electronics in large boxes, the volumetric weight is usually higher than the actual weight.
+
+---
+
+## Weight Mismatch Alert
+
+A Weight Mismatch Alert means that, based on past shipments of the SKU, the weight historically charged (the higher of volumetric weight and dead weight) differs from the weight you entered for this shipment.
+
+The alert helps you correct the weight before manifesting, so you avoid weight disputes and extra charges later.
+
+You can accept the recommended (historically charged) weight:
+- Individually, for each shipment.
+- In bulk: go to the New Orders tab, apply the Weight Mismatch Alert filter, select the orders, click Bulk Actions in the top-right corner, and select Accept and Update Weight.
+
+---
+
+## Editing declared weight before pickup
+
+When editing is allowed:
+- Pending / New status (not yet assigned to a courier, in the New tab): fully editable.
+- Ready to Ship (label generated): editing is restricted; you may need to cancel and re-create the order.
+- After pickup: editing is not possible.
+
+How to edit: go to Orders, open the order, click Edit, update the dead weight (in kg) and select the package. The package field shows the packages created in your account with their dimensions. Save, and the shipping charge is recalculated.
+
+Bulk edits: bulk action can only update the volumetric weight (dimensions) through the package option. Select the orders in the New tab, click Bulk action, select Update package, choose the package with the correct dimensions and submit. All selected orders are updated.
+
+If Edit is greyed out, the order may be in a state where editing is locked, or it contains a SKU whose weight is frozen. For details on weight freeze, contact your KAM or ask in Vector chat. You can also cancel the order and re-create it with the correct weight and dimensions.
+
+If the courier measures a different weight at pickup or at the hub, a discrepancy charge can still apply, even after you corrected the declared weight. Make sure the packed parcel matches what you declare.
+
+---
+
+## Avoiding discrepancy charges
+
+Declare the actual packed weight and dimensions, including packaging, when you create the shipment. A product-only or estimated weight leads to discrepancy charges.
+
+Weight dispute tickets are resolved within 4 days.
+
+---
+
 ## Need Help?
 
 If you couldn't find your answer here:

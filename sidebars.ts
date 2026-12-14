@@ -50,6 +50,7 @@ const sidebars: SidebarsConfig = {
         'features/labels',
         'features/cod-remittance',
         'features/weight-discrepancies',
+        'features/packaging-and-prohibited-items',
       ],
     },
 
@@ -64,6 +65,7 @@ const sidebars: SidebarsConfig = {
       items: [
         'features/returns-and-qc',
         'features/post-delivery-disputes',
+        'features/lost-and-damaged-shipments',
       ],
     },
 
@@ -104,12 +106,15 @@ const sidebars: SidebarsConfig = {
       collapsed: true,
       link: { type: 'doc', id: 'common-issues/index' },
       items: [
+        'common-issues/support-and-tickets',
         'common-issues/order-not-showing',
         'common-issues/courier-not-visible',
         'common-issues/shipping-errors',
         'common-issues/status-mismatch',
         'common-issues/upstream-updates',
         'common-issues/invoicing-payment-cod',
+        'common-issues/pickup-issues',
+        'common-issues/delivery-issues',
       ],
     },
   ],

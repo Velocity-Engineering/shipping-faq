@@ -205,3 +205,78 @@ RTO / Reverse Delivered to Your Warehouse ✓
 - **Account Manager:** To enable QC on returns or configure reverse logistics
 
 Include the **AWB number** in all return-related support queries.
+
+---
+
+## Receiving an RTO: inspect before opening
+
+Before opening an RTO, check the packaging, the AWB and the visible condition.
+
+If something looks wrong, accept the parcel and write remarks on the POD. Then record a 360° opening video showing the full package, label and contents.
+
+Never open a damaged or tampered RTO without recording it.
+
+Courier exceptions at receipt:
+- **Bluedart:** reject the shipment and write remarks on the POD.
+- **Xpressbees:** if the packet is tampered or re-taped with Xpressbees tape, reject it and raise a ticket with images.
+- **Shadowfax:** if the RTO delivery is OTP-based, record the issue on the delivery agent's device.
+
+---
+
+## Wrong or missing items in an RTO
+
+Raise the dispute from Vector chat within 48 hours of receiving the RTO.
+
+Proof to share:
+- 360° unboxing video showing all sides and the label
+- Packaging and label images
+- POD remarks
+- Pre-packing video with label, if available
+
+Share any extra proof the courier asks for within 48 hours.
+
+Disputes raised more than 2 days after the RTO is delivered can still be raised, but may not be eligible, and the courier's decision is final.
+
+Courier closure time: 7 to 10 days for most couriers. Bluedart 21 days; Amazon ATS, Blitz and Pikndel 14 to 20 days.
+
+RTO liability is capped at ₹2,500 or 100% of order value, whichever is lower.
+
+---
+
+## Revoking or cancelling an RTO
+
+An RTO can be revoked only if you request it within 5 hours of the shipment being marked RTO. Velocity then shares the request with the courier immediately.
+
+After 5 hours, once the status is RTO In-Transit, a revoke isn't possible.
+
+Couriers won't revoke prepaid shipments marked RTO, or OTP-verified cancellations.
+
+RTO tickets are resolved within 7 days.
+
+---
+
+## RTO taking too long to reach you
+
+If an RTO is past its promised date, Velocity escalates to the courier and tracks it until it is delivered back to you. RTO tickets are resolved within 7 days.
+
+For an RTO with no update for 5 or more days, raise a "shipment stuck" ticket. These are resolved within 10 days.
+
+---
+
+## Reverse pickup not done
+
+If a reverse pickup has not happened, Velocity expedites it within 24 to 48 hours.
+
+Delayed reverse shipments are escalated to the courier.
+
+Return tickets are resolved within 4 days.
+
+---
+
+## Reverse QC disputes
+
+Raise a reverse QC dispute within 48 hours.
+
+Proof: a 360° opening video and POD remarks. Xpressbees also needs the flyer barcode.
+
+Courier closure time: 7 to 10 days.

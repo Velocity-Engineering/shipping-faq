@@ -209,3 +209,27 @@ To check your configuration:
 - **Account Manager:** For billing-specific queries and credit limit requests
 
 For payment and billing issues, always include the **invoice number**, **UTR/transaction reference**, or **settlement ID** to help our team locate the record quickly.
+
+---
+
+## Payments, COD Remittance or Rate Card section not visible
+
+Most likely cause: your user does not have Financial Data Access. Without it, Payments, COD Remittance, Rate Card, shipping charges and remittance reports are hidden.
+
+How to fix:
+1. Ask your account admin to enable it: Settings > User Management > find your user > Edit > turn on Financial Data Access.
+2. Log out and log back in after the permission is changed.
+
+If you are the account owner and the section is still missing:
+- Do a hard refresh: Ctrl + Shift + R (Cmd + Shift + R on Mac).
+- Try a different browser.
+- If you have sub-accounts, check that you are on the right account.
+- If it is still missing, ask in Vector chat and say which section is missing.
+
+---
+
+## COD settlement missing or late
+
+A missing or late COD settlement is a finance query. Raise it from Vector chat; Velocity checks the payout cycle and ledger with the Finance team.
+
+COD, credit note and ledger queries are resolved within 4 days.

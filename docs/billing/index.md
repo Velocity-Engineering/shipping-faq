@@ -416,6 +416,14 @@ For urgent issues (account blocked, critical billing disputes, carrier SLA escal
 
 ---
 
+## Why the deducted amount is higher than the quote
+
+The most common reason is a weight discrepancy: the declared weight or dimensions did not include packaging, or the weight was estimated or product-only.
+
+Declare the packed weight and dimensions to avoid extra charges. See Weight Discrepancies for how charges are calculated.
+
+---
+
 ## 9. Wallet Troubleshooting
 
 ### Q: I added money but my wallet balance hasn't updated. What should I do?
