@@ -23,6 +23,7 @@ description: Track shipments, understand status updates, resolve tracking issues
 5. [Order Synchronization](#5-order-synchronization)
 6. [Customer-Facing Tracking](#6-customer-facing-tracking)
 7. [Common Issues](#7-common-issues)
+   - [Same AWB on two different orders](#q-i-can-see-the-same-awb-number-on-two-different-orders-is-this-a-bug)
 
 ---
 
@@ -291,6 +292,16 @@ If the status has not changed to **Picked Up** after 2–3 hours:
 3. If the carrier's site also shows "Ready for Pickup" after 3+ hours, the carrier may not have scanned the package at collection — contact support with the AWB number so we can follow up with the carrier
 
 > **This is different from** the scenario where tracking shows "Picked Up" but the package hasn't physically moved — that is a carrier pre-scan issue. This question addresses the reverse.
+
+---
+
+### Q: I can see the same AWB number on two different orders. Is this a bug?
+
+**A:** No — this is expected behavior. Carriers (3PLs) recycle AWB numbers after a period of time. If the same AWB appears on two different orders, it means the carrier reused the number for a newer shipment. The older order will typically already be in a final state (Delivered, RTO Delivered, etc.).
+
+Velocity tracks each shipment independently, so there is no data conflict — each order's tracking timeline shows the correct events for that specific shipment. This can occasionally surface in search results when both orders match an AWB lookup.
+
+If you are unsure which order is current, check the booking date or order ID rather than the AWB alone.
 
 ---
 
