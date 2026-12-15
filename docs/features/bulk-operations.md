@@ -234,6 +234,14 @@ If you are hitting the rate limit frequently due to legitimate high-volume needs
 
 ## 4. Troubleshooting Common Issues
 
+### The upload shows "successful" but no orders appear — what happened?
+
+This usually means the file was accepted but couldn't be parsed correctly. The most common cause is **deleted or modified column headers**.
+
+The sample CSV template has specific header names that the system uses to map each column. If you delete, rename, or reorder the headers, the system cannot read the file — it may show a success message but no orders will be created.
+
+**Fix:** Download the sample template again from the Bulk Upload page and re-enter your data without modifying the first row (the headers). Do not delete, rename, or rearrange the header columns.
+
 ### My bulk order upload failed. What should I do?
 
 | Error | Cause | Solution |
@@ -273,7 +281,8 @@ This can happen if:
 ### For Bulk Order Upload
 
 1. **Always use the sample template**: Download the latest template to ensure you have all required columns
-2. **Validate before uploading**: Check for empty mandatory fields before uploading
+2. **Never modify the headers**: The first row of the CSV must remain exactly as downloaded — do not delete, rename, or reorder the column headers
+3. **Validate before uploading**: Check for empty mandatory fields before uploading
 3. **Use consistent formats**: Keep phone numbers, pincodes, and prices in consistent formats
 4. **Group multi-item orders**: Use the same Order ID for items that belong together
 5. **Test with small batches first**: Upload 5-10 orders first to verify your data format
