@@ -83,6 +83,20 @@ If you believe a charge was applied incorrectly, ask in Vector chat on your Velo
 
 ## 2. Payment / Wallet Issues
 
+### Q: I can't see the Payments section or any financial data in my dashboard. It seems to be missing.
+
+**A:** This is a permissions issue, not a bug. The _Financial Data Access_ setting for your user account is likely set to _Not Allowed_.
+
+**Fix (requires account admin):**
+1. Go to **Settings → Users**
+2. Find the affected user and click **Edit**
+3. Set **Financial Data Access** to **Allowed**
+4. Save the changes — the section will appear immediately on next page load
+
+If you are the account admin and can't locate this setting, contact your Account Manager.
+
+---
+
 ### Q: I added money to my wallet but the balance hasn't updated. What should I do?
 
 **A:** Expected update timelines:
