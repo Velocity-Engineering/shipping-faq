@@ -11,7 +11,7 @@ Fetches real-time tracking details for one or more shipments.
 
 :::note[Rate limit]
 
-**50 requests per 5 minutes** per IP address.
+**10 requests per minute** per seller. See the [Rate Limits](/api/rate-limits) guide for headers and retry strategies.
 
 :::
 

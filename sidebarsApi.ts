@@ -16,6 +16,7 @@ const sidebars: SidebarsConfig = {
     // Foundations
     { type: 'doc', id: 'introduction',  label: 'Introduction' },
     { type: 'doc', id: 'authentication', label: 'Authentication' },
+    { type: 'doc', id: 'rate-limits',    label: 'Rate Limits' },
 
     // ── Account Setup ────────────────────────────────
     { type: 'doc', id: 'warehouse', label: 'Warehouses' },
