@@ -12,11 +12,51 @@ Rate limits protect the Velocity Shipping API from excessive traffic and ensure 
 - Limits are enforced at the **seller (client) level** — your API key's usage is counted independently of other sellers.
 - Exceeding a limit returns an `HTTP 429 Too Many Requests` response along with headers that tell you exactly when to retry.
 
+## The Token Bucket Algorithm
+
+Velocity's rate limiter uses a **token bucket** model, which allows short bursts of traffic while still enforcing a sustained throughput cap.
+
+### How it works
+
+Think of a bucket that holds a fixed number of tokens:
+
+- Every request **consumes one token**.
+- Tokens **refill continuously** at the configured rate (e.g. 0.4 tokens/sec).
+- When the bucket is full (at burst capacity), excess tokens are discarded — they do not accumulate beyond the burst limit.
+- If a request arrives and the bucket is **empty**, the API returns `429`.
+
+This means you can send a quick burst of requests (up to the burst limit) without being throttled, as long as you haven't exhausted your bucket. After a burst you need to wait for tokens to refill before sending more.
+
+### Example
+
+Using the values from the Tracking API (`X-RateLimit-Rate: 0.4`, `X-RateLimit-Burst: 5`):
+
+| Time | Action | Tokens before | Tokens after |
+|------|--------|--------------|-------------|
+| 0 s | Bucket is full at start | 5 | 5 |
+| 0 s | Send 5 requests in quick succession | 5 → 0 | 0 |
+| 0 s | 6th request → **429** | 0 | 0 |
+| 2.5 s | Wait 2.5 s — 1 token refills (1 / 0.4 req/s) | 0 | 1 |
+| 2.5 s | Send 1 request | 1 | 0 |
+| 5 s | Another 1 token refills | 0 | 1 |
+
+**Takeaway:** After exhausting the burst, you can send at most one request every 2.5 seconds (1 ÷ 0.4 req/s = 2.5 s per token).
+
+### Key values in the headers
+
+| Header | Value in example | What it means |
+|--------|-----------------|---------------|
+| `X-RateLimit-Rate` | `0.4` | Tokens added per second (sustained refill rate) |
+| `X-RateLimit-Burst` | `5` | Maximum tokens the bucket can hold |
+| `X-RateLimit-Limit` | `6` | Maximum requests possible in an instant (burst + 1) |
+| `X-RateLimit-Remaining` | `0` | Tokens left right now — `0` means next request will 429 |
+| `X-RateLimit-Reset` | `15` | Seconds until the bucket is completely full again |
+
 ## Rate Limits by Endpoint
 
 | Endpoint | Rate Limit |
 |----------|-----------|
-| `POST /custom/api/v1/order-tracking` | 10 requests / minute |
+| `POST /custom/api/v1/order-tracking` | 24 requests / minute (rate: 0.4 req/s, burst: 5) |
 
 All other endpoints include their rate limit in their respective documentation section.
 
