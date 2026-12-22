@@ -16,7 +16,7 @@ Rate limits protect the Velocity Shipping API from excessive traffic and ensure 
 
 | Endpoint | Rate Limit |
 |----------|-----------|
-| `POST /custom/api/v1/order-tracking` | 10 requests / minute |
+| `POST /custom/api/v1/order-tracking` | 24 requests / minute (rate: 0.4 req/s, burst: 5) |
 
 All other endpoints include their rate limit in their respective documentation section.
 
