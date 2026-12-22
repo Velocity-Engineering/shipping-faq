@@ -104,3 +104,7 @@ async function requestWithBackoff(fn, maxRetries = 5) {
 ### 4. Batch where the endpoint supports it
 
 Endpoints that accept batch input (e.g. the Tracking API accepts up to 50 AWBs per request) let you retrieve more data within your rate limit budget. Prefer one batched request over many individual ones.
+
+## Requesting Higher Limits
+
+The limits above are defaults. If your use case requires a higher quota, email [appdev@velocity.in](mailto:appdev@velocity.in) with a description of your use case. Note that rate limit increases are directly linked to the volume of orders processed through Velocity.
